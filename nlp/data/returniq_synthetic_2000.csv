@@ -1,0 +1,2001 @@
+review_text,label,split
+"The dress came too late for the event, delivery was slow.",Late Delivery,test
+I ordered my usual size but the jacket is way too big. Very disappointed.,Sizing,test
+"Wron item delivered, I asked for a laptop sleeve and got a different product. Want to return it.",Wrong Product,test
+"The headphones came with a dent and loose parts, clerly damaged. Please refund.",Damaged Item,test
+"Order kuch aur tha, kuch aur bhej diya.",Wrong Product,test
+I ordered green t-shirt but got the wrong colour and design. Very disappointed.,Wrong Product,test
+"The water bottle came with a dent and loose parts, clearly damaged. Thanks.",Damaged Item,test
+"tracking has not moved for 6 days, the delivery is delayed. please refund.",Late Delivery,test
+I ordered my usual size but the shoes is way too big. Very disappointed.,Sizing,test
+"गलत प्रोडक्ट डिलीवर हुआ, यह मेरा ऑर्डर नहीं है। Please help.",Wrong Product,test
+"Size chart was wrong, the shoes does not fit properly. Thanks.",Sizing,test
+"naaku wrong item vacchindi, nenu order chesindi kaadu. not happy.",Wrong Product,test
+Completely different product arrived instead of the phone case. Please help.,Wrong Product,test
+"Stitching came apart on the headphones, it looks defective.",Damaged Item,test
+"The kurta is much too small, I need a bigger size. Not happy.",Sizing,test
+"Please let me exchange for a larger size, the sneakers is tight.",Sizing,test
+The jacket was leaking and the seal was broken on arrival. Very disappointed.,Damaged Item,test
+the dress is too tight and does not fit me. please refund.,Sizing,test
+"The bag came too late for the event, delivery was slow. Thanks.",Late Delivery,test
+Courier delayed the parcel by 11 days with n update. Please refund.,Late Delivery,test
+"Product defective hai, jacket kaam nahi kar raha.",Damaged Item,test
+"Shipping took far too long, the mixer grinder reached after the festival. Please help.",Late Delivery,test
+"Delivery was very late, I waited 7 days extra. Please refund.",Late Delivery,test
+Maine blue sneakers order kiya tha lekin galat product aaya. Very disappointed.,Wrong Product,test
+"Naa order inka raledu, chala late ayyindi. Please refund.",Late Delivery,test
+"The jeans is much too small, I need a bigger size. Please refund.",Sizing,test
+"Order mismatch, I got a dress instead of  dress.",Wrong Product,test
+"प्रोडक्ट टूटा हुआ आया, बिल्कुल खराब है। Want to return it.",Damaged Item,test
+The kurta arrived cracked and the box was damaged.,Damaged Item,test
+"यह जूते बहुत बड़े हैं, फिट नहीं हो रहे। very disappointed.",Sizing,test
+Packaging was crushed and the laptop sleeve is broken. Please refund.,Damaged Item,test
+"naaku shirt damage ayyi vacchindi, broken undi.",Damaged Item,test
+"Mera shirt toota hua aaya, packing kharab thi.",Damaged Item,test
+"Stitching came apart on the watch, it looks defective. Please help.",Damaged Item,test
+"The package had the wrong size variant and wrong item, not my phone case. Not happy.",Wrong Product,test
+"the jacket is much too small, i need a bigger size. very disappointed.",Sizing,test
+"The jacket came too late for the event, delivery was slow.",Late Delivery,test
+"galat item mila, mera shoes nahi hai yeh.",Wrong Product,test
+I ordered a whte sneakers but received a blue one. Please help.,Wrong Product,test
+The shirt is too loose and large for me. Thanks.,Sizing,test
+"Size chart was wrong, the shoes does not fit properly. Very disappointed.",Sizing,test
+"Delivery was very late, I waited 10 days extra.",Late Delivery,test
+"Yeh shoes bahut bada hai, mujhe chhota size chahiye. Very disappointed.",Sizing,test
+"The laptop sleeve came with a dent and loose parts, clearly damaged. Very disappointed.",Damaged Item,test
+"Delivered way past the expected date, no longer needed the phone case.",Late Delivery,test
+"Received a broken jacket, it was damaged in transit.",Damaged Item,test
+There is a tear and a big scratch on the laptop sleeve. Please help.,Damaged Item,test
+"mixer grinder damaged mila, bilkul kharab product hai.",Damaged Item,test
+"यह जूते बहुत बड़ेहैं, फिट नहीं हो रहे। Not happy.",Sizing,test
+Courier delayed the parcel by 6 days with no update.,Late Delivery,test
+"tracking has notmoved for 7 days, the delivery is delayed.",Late Delivery,test
+"Mera sneakers bahut tight hai, size fit nahi hua. Want to return it.",Sizing,test
+"They sent me the wrong sneakers, not what I ordered. Please help.",Wrong Product,test
+"Please let me exchange for a larger size, the jacket is tight. Not happy.",Sizing,test
+डिब्बा टूटा हुआ था और सामान खराब निकला। please refund.,Damaged Item,test
+"Tracking has not moved for 2 days, the delivery is delayed. Want to return it.",Late Delivery,test
+"The package had the wrong size variant and wrong item, not my sneakers.",Wrong Product,test
+"10 din der se aaya parcel, delivery late thi. Please help.",Late Delivery,test
+"galat item mila, mera phone case nahi hai yeh. want to return it.",Wrong Product,test
+"Size galat hai, kurta fitting mein nahi aaya.",Sizing,test
+The kurta in the box is a different model than the one on the order. Please refund.,Wrong Product,test
+"stitching came apart on the phone case, it looks defective.",Damaged Item,test
+the package arrived 8 days after the promised date.,Late Delivery,test
+I ordered red dress but got the wrong colour and design.,Wrong Product,test
+"Delivery mein bahut der ho gayi, samay pa nahi mila. Please help.",Late Delivery,test
+"Delivery mein bahut der ho gayi, samay par nahi mila. Please help.",Late Delivery,test
+"Item is faulty, the headphones does not turn on at all. Very disappointed.",Damaged Item,test
+"Shipping took far too long, the bag reached after the festival. Thanks.",Late Delivery,test
+"dress ka size chhota nikla, return karna hai. Very disappointed.",Sizing,test
+"The package had the wrong size variant and wrong item, not my t-shirt. Please refund.",Wrong Product,test
+Completely different product arrived instead of the bag. Very disappointed.,Wrong Product,test
+The shoes is too loose and large for me. Please refund.,Sizing,test
+"They sent me the wrong jacket, not what Iordered. Thanks.",Wrong Product,test
+The shirt in the box is a different model than the one on the order. Want to return it.,Wrong Product,test
+The jacket is defective and stopped working after one day. Please refund.,Damaged Item,test
+I ordered my usual size but the t-shirt is way too big.,Sizing,test
+"My order is still not delivered, it is 9 days overdue. Not happy.",Late Delivery,test
+"The screen of the kurta is cracked, very poor packing. Not happy.",Damaged Item,test
+"Naa shirt size chala pedda undi, fit avvaledu. Please rfund.",Sizing,test
+"My order is still not delivered, it is 12 days overdue. Not happy.",Late Delivery,test
+"Fit is terrible, the jeans is baggy around the chest. Want to return it.",Sizing,test
+"received a broken shoes, it was damaged in transit.",Damaged Item,test
+"Order mismatch, I got a bag instead of a sneakers. Please refund.",Wrong Product,test
+It was supposed to arrive last week but came 3 days late.,Late Delivery,test
+"Delivered way past the expected date, no longer needed the phone case. Thanks.",Late Delivery,test
+Completely different product arrived instead of the dress. Not happy.,Wrong Product,test
+"Shipping took far too long, the jeans reached after the festival. Very disappointed.",Late Delivery,test
+The t-shirt is a size smaller than the label says. Want to return it.,Sizing,test
+"Naa sneakers size chala pedda undi, fit avvaledu. Very disappointed.",Sizing,test
+"Tracking has not moved for 7 days, the delivery is delayed. Thanks.",Late Delivery,test
+"Delivery was very late, I waited 11 days extra. Very disappointed.",Late Delivery,test
+"ऑर्डर बहुत देर से पहुंचा, डिीवरी लेट हो गई।",Late Delivery,test
+"The sneakers runs small, sleeves and waist are too tight. Please refund.",Sizing,test
+The dress is too tight and does not fit me.,Sizing,test
+"12 din der se aaya parcel, delivery late thi.",Late Delivery,test
+"ऑर्डर बहुत देर से पहुंचा, डिलीवरी लेट हो गई। Please help.",Late Delivery,test
+The t-shirt was leaking and the seal was broken on arrival.,Damaged Item,test
+"galat item mila, mera shirt nahi hai yeh. very disappointed.",Wrong Product,test
+It was supposed to arrive last week but came 2 days late. Thanks.,Late Delivery,test
+"Mera order abhi tak nahi aaya, delivery bahut late hui.",Late Delivery,test
+"प्रोडक्ट टूटा हुआ आया, बिल्कुल खराब है। Please help.",Damaged Item,test
+"The screen of the watch is cracked, very poor pcking. Very disappointed.",Damaged Item,test
+the sneakers is a size smaller than the label says. very disappointed.,Sizing,test
+"मैंने काली शर्ट मंगाई थी लेकिन सफेद आई, गलत सामान मिला। Please help.",Wrong Product,test
+I ordered my usual size but the jacket is way too big. Not happy.,Sizing,test
+"Naaku t-shirt damage ayyi vacchindi, broken undi. Not happy.",Damaged Item,test
+"stitching came apart on the phone case, it looks defective. thanks.",Damaged Item,test
+"यह जूते बहुत बड़े हैं, फिट नहीं हो रहे। Not happy.",Sizing,test
+"The sneakers came with a dent and loose parts, clearly damaged.",Damaged Item,test
+"laptop sleeve damaged mila, bilkul kharab product hai. Want to return it.",Damaged Item,test
+The kurta arrived cracked and the box was damaged. Please refund.,Damaged Item,test
+"Received someone else's order, this is not my sneakers. Want to return it.",Wrong Product,test
+Maine blue dress order kiya tha lekin galat product aaya. Please help.,Wrong Product,test
+"Mera order abhi tak nahi aaya, delivery bahut late hui. Want to return it.",Late Delivery,test
+"Item is faulty, the jacket does not turn on at all. Not happy.",Damaged Item,test
+I ordered my usual size but the shirt is way too big. Want to return it.,Sizing,test
+"order mismatch, i got a t-shirt instead of a shirt. very disappointed.",Wrong Product,test
+"నాకు వచ్చిన వసతువు విరిగిపోయి ఉంది, పాడైపోయింది.",Damaged Item,test
+"The shoes runs small, sleeves and waist are too tight. Not happy.",Sizing,test
+"Tracking has not moved for 5 days, te delivery is delayed. Please refund.",Late Delivery,test
+the package arrived 2 days after the promised date. very disappointed.,Late Delivery,test
+I ordered grey t-shirt but got the wrong colour and design.,Wrong Product,test
+నేను నల్ల షూస్ ఆర్డర్ చేశాను కనీ తెల్ల సాండల్స్ వచ్చాయి.,Wrong Product,test
+"Fit is terrible, the jeans is baggy around th chest.",Sizing,test
+"Size chart was wrong, the dress dos not fit properly.",Sizing,test
+"My order is still not delivered, it is 2 days overdue. Very disappointed.",Late Delivery,test
+"Yeh jeans bahut bada hai, mujhe chhota size chahiye. Want to return it.",Sizing,test
+The bag is defective and stopped working after one day. Please help.,Damaged Item,test
+"Order mismatch, I got a t-shirt instead of a shirt. Thanks.",Wrong Product,test
+The shoes is a size smaller than the label says.,Sizing,test
+"Delivered way past the expected date, no longer needed the headphones. Thanks.",Late Delivery,test
+"Mera order abhi tak nahi aaya, delivery bahut late hui. Please help.",Late Delivery,test
+"the screen of the headphones is cracked, very poor packing. please refund.",Damaged Item,test
+"Mera water bottle toota hua aaya, packing kharab thi. Please refund.",Damaged Item,test
+There is a tar and a big scratch on the jacket. Want to return it.,Damaged Item,test
+"galat item mila, mera kurta nahi hai yeh. very disappointed.",Wrong Product,test
+"ऑर्डर बहुत देर से पहुंचा, डिलीवरी लेट हो गई। Want to return it.",Late Delivery,test
+"My order is still not delivered, it is 2 days overdue. Want to return it.",Late Delivery,test
+The package arrived 10 days after the promised date. Please refund.,Late Delivery,test
+It was supposed to arrive last week but came 7 days late. Very disappointed.,Late Delivery,test
+Maine green sneakers order kiya tha lekin galat product aaya.,Wrong Product,test
+The kurta is a size smaller than the label says.,Sizing,test
+It was supposed to arrive last week but came 2 days late. Want to return it.,Late Delivery,test
+Packaging was crushed and the water bottle is broken.,Damaged Item,test
+The package arrived 5 days after the promised date. Please refund.,Late Delivery,test
+"The screen of the water bottle is cracked, very poor packing. Thanks.",Damaged Item,test
+The t-shirt is defective and stopped working after one day. Very disappointed.,Damaged Item,test
+maine grey t-shirt order kiya tha lekin galat product aaya.,Wrong Product,test
+"too short in length, the dress does not fit my height. want to return it.",Sizing,test
+"Naa shirt size chala pedda undi, fit avvaledu. Thanks.",Sizing,test
+"My order is still not delivered, it is 8 days overdue. Not happy.",Late Delivery,test
+"Mera jeans toota hua aaya, packing kharab thi.",Damaged Item,test
+packaging was crushed and the mixer grinder is broken. not happy.,Damaged Item,test
+"galat item mila, mera kurta nahi hai yeh. want to return it.",Wrong Product,test
+"నా షర్ట్ చాలా బిగుతుగా ఉంది, సైజ్ సరిపోలేదు.",Sizing,test
+"Size galat hai, shirt fitting mein nahi aaya.",Sizing,test
+"shirt damaged mila, bilkul kharab product hai. Want to return it.",Damaged Item,test
+Courier delayed the arcel by 8 days with no update. Thanks.,Late Delivery,test
+"Prodct defective hai, jacket kaam nahi kar raha. Please help.",Damaged Item,test
+"Shipping took far too long, the bag reached after the festival. Not happy.",Late Delivery,test
+"నాకు వచ్చిన వస్తువు విరిగిపోయి ఉంది, పాడైపోయింది. Pleae refund.",Damaged Item,test
+"Stitching came apart on the t-shirt, it looks defective. Very disappointed.",Damaged Item,test
+"yeh shirt bahut bada hai, mujhe chhota size chahiye. not happy.",Sizing,test
+"Seller shipped an incorrect item, this is not the jacket I bought. Please help.",Wrong Product,test
+Promised two day delivery but it took 6 days.,Late Delivery,test
+maine green jeans order kiya tha lekin galat product aaya.,Wrong Product,test
+"The jacket came too late for the event, delivery was slow. Want toreturn it.",Late Delivery,test
+"Order mismatch, I got a t-shirt instead of a t-shirt.",Wrong Product,test
+"Size chart was wrong, the shirt does not fit properly.",Sizing,test
+"Delivery was very lat, I waited 5 days extra. Please refund.",Late Delivery,test
+"Seller shipped an incorrect item, this is not the watch I bought. Please refund.",Wrong Product,test
+"Naaku jacket damage ayyi vacchindi, broken undi. Please refund.",Damaged Item,test
+Courier delayed the parcel by 12 days with no update. Please help.,Late Delivery,test
+The jacket came too late for the event delivery was slow. Not happy.,Late Delivery,test
+"Size hart was wrong, the shirt does not fit properly.",Sizing,test
+The shoes in the box is a different model than the one on the order. Thanks.,Wrong Product,test
+The phone case arrived cracked and the box was damged.,Damaged Item,test
+The sneakers in the box is a different model than the one on the order.,Wrong Product,test
+"Item is faulty, the headphones does not turn on at all.",Damaged Item,test
+"Delivered way past the expected date, no longer needed the shoes. Thanks.",Late Delivery,test
+i ordered black kurta but got the wrong colour and design.,Wrong Product,test
+"Product defective hai, shoes kaam nahi kar raha. Please refund.",Damaged Item,test
+"Delivered way past the expected date, no longer needed the mixer grinder. Very disappointed.",Late Delivery,test
+i ordered a white sneakers but received a black one. not happy.,Wrong Product,test
+"Mera sneakers toota hua aaya, packing kharab thi.",Damaged Item,test
+"received a broken mixer grinder, it was damaged in transit.",Damaged Item,test
+"My order is still not delivered, it is 4 days overdue. Please help.",Late Delivery,test
+"Delivery was very late, I waited 11 days extra. Please help.",Late Delivery,test
+Completely different product arrived instead of the shirt. Very disappointed.,Wrong Product,test
+"Received someone else's order, this is ot my watch. Want to return it.",Wrong Product,test
+The laptop sleeve arrived cracked and the box was damaged. Thanks.,Damaged Item,test
+"Naa jeans size chala pedda undi, fit avvaledu. Thanks.",Sizing,test
+"Received someone else's order, this is not my phone case. Please help.",Wrong Product,test
+"Naa jacket size chala pedda undi, fit avvaledu.",Sizing,test
+"The sneakers runs small, sleeves and waist are too tight.",Sizing,test
+"Mera shirt bahut tight hai, size fit nahi hua.",Sizing,test
+"received someone else's order, this is not my laptop sleeve. thanks.",Wrong Product,test
+"Received a broken dress, it was damaged in transit. Very disappointed.",Damaged Item,test
+डिब्बा टूटा हुआ था और सामान राब निकला। Very disappointed.,Damaged Item,test
+"tracking has not moved for 3 days, the delivery is delaye. please refund.",Late Delivery,test
+"The shoes came too late for the event, delivery was slow. Not happy.",Late Delivery,test
+There is a tear and a big scratch on the watch. Not happy.,Damaged Item,test
+"Please let me exchange fo a larger size, the shoes is tight. Want to return it.",Sizing,test
+Packaging was crushed and the bag is broken.,Damaged Item,test
+"Too short in length, the dress does not fit my height.",Sizing,test
+"Size chart was wrong, the jacket does not fit properly. Want to return it.",Sizing,test
+Completely different product arrived instead of the headphones. Please refund.,Wrong Product,test
+I ordered a black sneakers but received a blue one. Please help.,Wrong Product,test
+"order mismatch, i got a headphones instead of a kurta. very disappointed.",Wrong Product,test
+"yeh jeans bahut bada hai, mujhe chhota size chahiye. not happy.",Sizing,test
+"Delivery was very late, I waited 9 days extra.",Late Delivery,test
+"Please let me exchange for a larger size, the dress is tight.",Sizing,test
+I ordered my usual size but the dress is way too big. Please help.,Sizing,test
+"यह जूते बहुत बड़े हैं, फिट नहीं हो रहे। please help.",Sizing,test
+"item is faulty, the drss does not turn on at all.",Damaged Item,test
+"2 din der se aaya parcel, delivery late thi. Very disappointed.",Late Delivery,test
+"Wrong item delivered, I asked for a dress and got a different product. Very disappointed.",Wrong Product,test
+The jacket is too loose and lare for me.,Sizing,test
+I ordered my usual size but the t-shirt is way too big. Please refund.,Sizing,test
+i ordered a red dress but received a blue one. thanks.,Wrong Product,test
+"Item is faulty, the bag does not turn on at all. Please help.",Damaged Item,test
+"Please let me exchange fo a larger size, the jacket is tight.",Sizing,test
+"प्रोडक्ट टूटाहुआ आया, बिल्कुल खराब है। Very disappointed.",Damaged Item,test
+"Order mismatch, I got a sneakers instead of a kurta. Not happy.",Wrong Product,test
+"My order is still not delivered, it is 11 days overdue. Thanks.",Late Delivery,test
+Courier delayed the parcel by 4 days with no update. Not happy.,Late Delivery,test
+"Naa shirt ize chala pedda undi, fit avvaledu.",Sizing,test
+"Mera jeans bahut tight hai, size fit nahi hua. Not happy.",Sizing,test
+courier delayed the parcel by 4 days with no update. please help.,Late Delivery,test
+"Naa t-shirt size chala pedda undi, fit avvaledu.",Sizing,test
+"Shipping took far too long, the jacket reached after the festival.",Late Delivery,test
+The jacket is a size smaller than the label says. Want to return it.,Sizing,test
+"Delivered way past the expected date, no longer needed the kurta. Please help.",Late Delivery,test
+"Order mismatch,  got a shoes instead of a dress.",Wrong Product,test
+"10 din der se aaya parcel, deliver late thi. Thanks.",Late Delivery,test
+The dress is too loose and large for me. Not happy.,Sizing,test
+"the package had the wrong size variant and wrong item, not my phone case. thanks.",Wrong Product,test
+"Item is faulty, the watch does not turn on at all. Please help.",Damaged Item,test
+I ordered a black t-shirt but received a gry one. Very disappointed.,Wrong Product,test
+"The screen of the mixer grinder is cracked, very poor packing. Please help.",Damaged Item,test
+the jeans was leaking and the seal was broken on arrval.,Damaged Item,test
+"Tracking has not moved for 11 days, the delivery is delayed. Thanks.",Late Delivery,test
+"Thelaptop sleeve came with a dent and loose parts, clearly damaged. Please help.",Damaged Item,test
+"item is faulty, the headphones does not turn on at all. thanks.",Damaged Item,test
+"order kuch aur tha, kuch aur bhej diya. want to return it.",Wrong Product,test
+"The jacket runs small, sleeves and waist are too tight.",Sizing,test
+"Mera phone case toota hua aaya, packing kharab thi.",Damaged Item,test
+"Shipping took far too long, the mixer grinder reached after the festival.",Late Delivery,test
+"प्रोडक्ट टूटा हुआ आया, बिल्कुल खराब है। Not happy.",Damaged Item,test
+"Seller shipped an incorrect item, this is not the shoes I bought. Want to return it.",Wrong Product,test
+"received someone else's order, this is not my shoes. not happy.",Wrong Product,test
+The jeans is too loose and large for me.,Sizing,test
+the jacket in the box is a different model than the one on the order. thanks.,Wrong Product,test
+"Too short in length, the jacket does not fit my height.",Sizing,test
+"the package had the wrong size variant and wrong item, not my mixer grinder. not happy.",Wrong Product,test
+"they sent me the wrong watch, not what i ordered.",Wrong Product,test
+the phone case is defective and stopped working after one day. please refund.,Damaged Item,test
+Packaging was crushed and the t-shirt is broken. Not happy.,Damaged Item,test
+"Tracking has not moved for 8 days, the delivery is delayed.",Late Delivery,test
+"Seller shipped an incorrect item, this is not the dress I bought. Please refund.",Wrong Product,test
+"Fit is terrible, the jacket is baggy around the chest.",Sizing,test
+Courier delayed the parcel by 3 days with no update. Please refund.,Late Delivery,test
+I ordered my usual size but the jacket is way too big. Please refund.,Sizing,test
+"The shirt came too late for the event, delivery was slow. Plase refund.",Late Delivery,test
+"Wrong item delivered, I asked for a watch and got a different product. Please refund.",Wrong Product,test
+"my order is still not elivered, it is 6 days overdue.",Late Delivery,test
+"sneakers ka size chhota nikla, return karna hai.",Sizing,test
+"Too short in length, the kurta does not fit my height.",Sizing,test
+"यह जूते बहुत बड़ेहैं, फिट नहीं हो रहे। Very disappointed.",Sizing,test
+I ordered black kurta but got the wrong colour and design. Please help.,Wrong Product,test
+"Received someone else's order, this is nt my headphones. Please refund.",Wrong Product,test
+"Delivery was very late, I waited 11 days extra.",Late Delivery,test
+the jeans is too tight and does not fit me. please refund.,Sizing,test
+the package arrived 6 days after the promised date.,Late Delivery,test
+"Shipping took far too long, the kurta reached after the festival. Thanks.",Late Delivery,test
+"2 din der se aaya parcel, delivery late thi. Please help.",Late Delivery,test
+"प्रोडक्ट टूटा हुआ आया, बिल्कुल खराब है। not happy.",Damaged Item,test
+The jacket is a size smaller than the label says.,Sizing,test
+Maine red sneakers rder kiya tha lekin galat product aaya. Please refund.,Wrong Product,test
+"Fit is terrible, the dress is baggy around the chest. Please refund.",Sizing,test
+"My order is still not delivered, it is 8 days overdue.",Late Delivery,test
+"The package had the wrong size variant and wrong item, not my shirt. Not happy.",Wrong Product,test
+"The shirt came with a dent and loose parts, clearly damaged. Thanks.",Damaged Item,test
+"मैंने काली शर्ट मंगाई थी लेकिन फेद आई, गलत सामान मिला। Please refund.",Wrong Product,test
+completely different product arrived instead of the bag. please refund.,Wrong Product,test
+"Size galat hai, jacket fitting mein nahi aaya. Please refund.",Sizing,test
+"मेरी शर्ट बहुत तंग है, साइज़ ठीक नहीं ह। Not happy.",Sizing,test
+It was supposed to arrive last week but came 11 days late. Please help.,Late Delivery,test
+"The shoes is much too small, I need a bigger size.",Sizing,test
+"Fit is terrible, the shirt is baggy around the chest. Please refund.",Sizing,test
+"Wrong item delivered, I asked for a dress and got a different product. Please refund.",Wrong Product,test
+"Shipping took far too long, the headphones reached after the festival.",Late Delivery,test
+I ordered green shirt but got the wrong colour and design.,Wrong Product,test
+"The laptop sleeve came too late for the event, delivery was slow. Not happy.",Late Delivery,test
+The mixer grinder is defecive and stopped working after one day. Not happy.,Damaged Item,test
+"kurta ka size chhota nikla, return karna hai.",Sizing,test
+"Size galat hai, shoes fitting mein nahi aaya. Please refund.",Sizing,test
+"My order is sill not delivered, it is 6 days overdue.",Late Delivery,test
+"Tracking has not moved for 3 days, the delivery is delayed. Want to return it.",Late Delivery,test
+"Mera dress bahut tight hai, size fit nahi hua. Want to return it.",Sizing,test
+The mixer grinder is defective and stopped working after one day. Want to return it.,Damaged Item,test
+"Yeh shirt bahut bada hai, mujhe chhota size chahiye. Not happy.",Sizing,test
+the package arrived 5 days after the promised date. pease refund.,Late Delivery,test
+"Galat item mila, mera shirt nahi hai yeh.",Wrong Product,test
+The bag was leaking and the seal was broken on arrival. Thanks.,Damaged Item,test
+Courier delayed the parcel by 2 days with no update. Want to return it.,Late Delivery,test
+Maine white jeans order kiya tha lekin galat product aaya. Please help.,Wrong Product,test
+"Order mismatch, I got a watch instead of a shirt.",Wrong Product,test
+Packaging was crushed and the dress is broken. Please refund.,Damaged Item,test
+"Please let me exchange for a larger size, the kurta is tight. Very disappointed.",Sizing,test
+I ordered a blue dress but received a back one. Want to return it.,Wrong Product,test
+"My order is till not delivered, it is 10 days overdue.",Late Delivery,test
+"wrong item delivered, i asked for a water bottle and got a different product. please refund.",Wrong Product,test
+The headphones arrived cracked and the box was damaged.,Damaged Item,test
+"They sent me the wrong laptop sleeve, not what I ordered. Thanks.",Wrong Product,test
+"product defective hai, bag kaam nahi kar raha.",Damaged Item,test
+it was supposed to arrive last week but came 8 days late.,Late Delivery,test
+"shipping took far too long, the shirt reached after the festival. please help.",Late Delivery,test
+"Delivery mein bahut der ho gayi, samay par nahi mila. Want to return it.",Late Delivery,test
+"The laptop sleeve came too late for the event, delivery was slow. Please refund.",Late Delivery,test
+"sneakers ka size chhota nikla, return karna hai. Please help.",Sizing,test
+Courier delayed the parcel by 9 days with no update. Please refund.,Late Delivery,test
+"Please let me exchange for a larger size, the dress is tight. Please help.",Sizing,test
+"Yeh dress bahut bada hai, mujhe chhota size chahiye.",Sizing,test
+the mixer grinder is defective and stopped working after one day.,Damaged Item,test
+"Mera t-shirt toota hua aaya, packing kharab thi. Very disappointed.",Damaged Item,test
+"delivery mein bahut der ho gayi, samay par nahi mila.",Late Delivery,test
+there is a tear and a big scratch on the water bottle.,Damaged Item,test
+"पार्सल अभी तक नहीं आया, बहुत दरी हुई।",Late Delivery,test
+"Item is faulty, the bag does not turn on at all. Please refund.",Damaged Item,test
+"Size galat hai, t-shirt fitting mein nahi aaya. Please help.",Sizing,test
+"shoes damaged mila, bilkul kharab product hai.",Damaged Item,test
+"the kurta came too late for the event, delivery was slow. very disappointed.",Late Delivery,test
+"నాకు వచ్చిన వస్తువు విరిగిపోయి ఉంది, పాడైపోయింది. please help.",Damaged Item,test
+The jeans is too tight and does not fit me. Please help.,Sizing,test
+"The water bottle came too late for the event, delivery was slow. Thanks.",Late Delivery,test
+"Yeh t-shirt bahut bada hai, mujh chhota size chahiye. Want to return it.",Sizing,test
+"Please let me exchange for a larger size, the t-shirt is tight. Want to return it.",Sizing,test
+"Wrong itemdelivered, I asked for a jeans and got a different product. Please refund.",Wrong Product,test
+"The laptop sleeve came too late for the event, delivery was slow.",Late Delivery,test
+"Order mismatch, I got a sneakers instead of a sneakers.",Wrong Product,test
+"Yeh jacket bahut bada hai, mujhe chhota size chahiye. Please help.",Sizing,test
+"Delivery was very late, I waited 5 days extra. Please refund.",Late Delivery,test
+the sneakers is defective and stopped working after one day. not happy.,Damaged Item,test
+The watch is defective and stopped working after one day. Please refund.,Damaged Item,test
+"the laptop sleeve came too late for the event, delivery was slow.",Late Delivery,test
+"the shirt is much too small, i need a bigger size. not happy.",Sizing,test
+"delivery was very late, i waited 4 days extra.",Late Delivery,test
+it was supposed to arrive last week but came 8 days late. please refund.,Late Delivery,test
+"The laptop sleeve came with a dent and loose parts, clearly damaged. Want to return it.",Damaged Item,test
+The dress is a size smaller than the label says. Not happy.,Sizing,test
+"The kurta runs small, sleeves and waist are too tight. Not happy.",Sizing,test
+"They sent me the wrong phone case, not what I ordered. Not happy.",Wrong Product,test
+"my order is still not delivered, it is 2 days overdue. not happy.",Late Delivery,test
+"Size chart was wrong, the dress does not fit properly.",Sizing,test
+the dress was leaking and the seal was broken on arrival.,Damaged Item,test
+"Delivered way past the expected date, no longer needed the jeans. Please help.",Late Delivery,test
+"Naa order inka raledu, chala late yyindi. Not happy.",Late Delivery,test
+the bag in the box is a different model than the one on the order.,Wrong Product,test
+"Order mismatch, I got a laptop sleeve instead of a t-shirt. Very disappointed.",Wrong Product,test
+"The kurta runs small, sleeves and waist are too tight. Please help.",Sizing,test
+"मेरी शर्ट बहुत तंग है, साइज़ ठीक नहीं है। Very disappointed.",Sizing,test
+"Mera sneakers toota hua aaya, packing kharab thi. Very disappointed.",Damaged Item,test
+"jacket ka size chhota nikla, return karna hai.",Sizing,test
+The headphones is defective and stopped working after one day. Not happy.,Damaged Item,test
+"Size galat hai, jacket fitting mein nahi aaya. Very disappoined.",Sizing,test
+it was supposed to arrive last week but came 2 days late. want to return it.,Late Delivery,train
+"shoes ka size chhota nikla, return karnahai. Not happy.",Sizing,test
+I ordered a red kurta but received a black one. Please refund.,Wrong Product,test
+The kurta is too tight and does not fit me.,Sizing,test
+Promised two day delivery but it took 5 days. Please help.,Late Delivery,train
+The package arrived 2 days after the promised date. Want to return it.,Late Delivery,train
+"Siz chart was wrong, the dress does not fit properly.",Sizing,test
+"డెలివరీ చాలా ఆలస్యంగా వచ్చింది, చెప్పిన తేదీకి రాలేదు. not happy.",Late Delivery,train
+courier delayed the parcel by 6 days with no update. please refund.,Late Delivery,train
+"Shipping took far too long, the sneakers reached after the festival. Thanks.",Late Delivery,train
+"shirt ka size chhota nikla, return karna hai. Thanks.",Sizing,train
+"naa order inka raledu, chala late ayyindi. thanks.",Late Delivery,train
+"Shipping took far too long, the kurta reachd after the festival.",Late Delivery,train
+I ordered a green kurta but received a grey one.,Wrong Product,test
+Received someone else's order this is not my kurta.,Wrong Product,test
+"Naaku dress damage ayyi vacchindi, broken undi. Not happy.",Damaged Item,test
+The shoes is a siz smaller than the label says. Thanks.,Sizing,train
+The package arrived 9 days after the promised date. Not happy.,Late Delivery,train
+"Order mismatch, I got a laptop sleeve instead of a jacket. Please refund.",Wrong Product,test
+"Mera laptop sleeve toota hua aaya, packing kharab thi. Want to return it.",Damaged Item,test
+Thee is a tear and a big scratch on the watch.,Damaged Item,test
+"The package had the wrong size variant and wrong item, not my phone case.",Wrong Product,test
+"Product defective hai, jeans kaam nahi kar raha. Thanks.",Damaged Item,test
+"Tracking has not moved for 6 days, the delivery is delayed. Want to return it.",Late Delivery,train
+it was supposed to arrive last week but came 4 days late.,Late Delivery,train
+"Delivery mein bahut der ho gayi, samay par nahi mila. Thanks.",Late Delivery,train
+"Naa kurta size chala pedda undi, fit avvaledu. Thanks.",Sizing,train
+There is a tear and a big scratch on the phone case. Want to return it.,Damaged Item,test
+डिब्बा टूटा हुआ था और सामान खराब निकला। Not happy.,Damaged Item,test
+"Mera jacket toota hua aaya, packing kharab thi.",Damaged Item,test
+Completely different product arrived instead of the jacket. Very disappointed.,Wrong Product,test
+"Shipping took far too long, the kurta reached after the festival. Please help.",Late Delivery,train
+"Mera jacket bahut tight hai, size fit nahi hua. Not happy.",Sizing,train
+"प्रोडक्ट टूटा हुआ आया, बिल्कुल खराब है not happy.",Damaged Item,test
+"Stitching came apart on the shirt, it looks defective. Want to return it.",Damaged Item,test
+I ordered my usual size but the jeans is way too big. Thanks.,Sizing,train
+There is a tear and a big scratch on the sneakers. Very disappointed.,Damaged Item,test
+"Product defective hai, kurta kaam nahi kar raha. Thanks.",Damaged Item,test
+"मेरी शर्ट बहुत तंग है, साइज़ ठीक नहीं है। want to return it.",Sizing,train
+నేను నల్ల షూస్ ఆర్డర్ చేాను కానీ తెల్ల సాండల్స్ వచ్చాయి. Please refund.,Wrong Product,test
+"tracking has not moved for 7 days, the delivery is delayed. please help.",Late Delivery,train
+"Too short in length, the shoes does not fit my height.",Sizing,train
+"गलत प्रोडक्ट डिलीवर हुआ, यह मेरा ऑर्डर नहीं है। want to return it.",Wrong Product,test
+నేను నల్ల ూస్ ఆర్డర్ చేశాను కానీ తెల్ల సాండల్స్ వచ్చాయి. Please refund.,Wrong Product,test
+"prouct defective hai, jacket kaam nahi kar raha. not happy.",Damaged Item,test
+"stitching came apar on the laptop sleeve, it looks defective.",Damaged Item,test
+"The water bottle came too late for the event, delivery was slow. Not happy.",Late Delivery,train
+"headphones damaged mila, bilkul kharab product hai. Thanks.",Damaged Item,train
+"fit is terrible, the jeans is baggy around the chest.",Sizing,train
+"Wrong item delivered, I asked for a water bottle and got a different product.",Wrong Product,test
+The dress is too lose and large for me. Want to return it.,Sizing,train
+"The shoes runs small, sleeves and waist are too tight.",Sizing,train
+"naa jacket size chala pedda undi, fit avvaledu. want to rturn it.",Sizing,train
+it was supposed to arrive last week but came 7 days late.,Late Delivery,train
+"Received a broken shoes, it was damaged in transit. Very disappointed.",Damaged Item,train
+"मेरी शर्ट बहुत तंग है, साइज़ ठीक नहीं है।",Sizing,train
+"Galat item mila, mera phone case nahi hai yeh. Not happy.",Wrong Product,test
+Packaging was crushed and the shoes is broken.,Damaged Item,train
+The kurta in the box is a different model than the one on the order.,Wrong Product,test
+"Delivery mein bahut der ho gayi, saay par nahi mila.",Late Delivery,train
+"Received someone else's order, this is not my t-shirt.",Wrong Product,test
+"naaku wrong item vacchindi, nenu order chesindi kaadu. thanks.",Wrong Product,test
+"Order mismatch, I got a dress instead of a sneakers.",Wrong Product,test
+i ordered a white dress but received a black one. very disappointed.,Wrong Product,test
+"Yeh sneakers bahut bada hai, mujhe chhota size chahiye. Thanks.",Sizing,train
+"tracking has not moved for 11 days, the delivery is delayed. not happy.",Late Delivery,train
+I ordered white jacket but got the wrong colour and design.,Wrong Product,test
+"Thescreen of the sneakers is cracked, very poor packing. Not happy.",Damaged Item,train
+"Naa order inka raledu, chala late ayyindi. Thanks.",Late Delivery,train
+it was supposed to arrive last week but came 5 days late. very disappointed.,Late Delivery,train
+"They sent me the wrong shirt, no what I ordered. Very disappointed.",Wrong Product,test
+"watch damaged mila, bilkul kharab product hai. thanks.",Damaged Item,train
+"naa shirt size chala pedda undi, fit avvaledu.",Sizing,train
+"Delivered way past the expected date, no longer needed the bag. Please help.",Late Delivery,train
+"Too short in length, the kurta does not fit my height. Please help.",Sizing,train
+"naa jacket size chala pedda undi, fit avvaledu.",Sizing,train
+The phone case in the box is a different model than the one on the order. Want to return it.,Wrong Product,train
+"Item is faulty, the shirt does not turn on at all. Not happy.",Damaged Item,train
+Maine grey jeans order kiya tha lekin galat product aaya. Want to return it.,Wrong Product,train
+"shirt damaged mila, bilkul kharab product hai. Not happy.",Damaged Item,train
+"Naaku shoes damage ayyi vacchindi, broken undi.",Damaged Item,train
+"wrong item delivered, i asked for a kurta and got a different product. please refund.",Wrong Product,train
+"Stitching came apart on the bag, it looks defective. Want to return it.",Damaged Item,train
+"Order mismatch, I got a t-shirt instead of a shirt. Very disappointed.",Wrong Product,train
+"Please let me exchange for a larger size, the t-shirt is tight. Please help.",Sizing,train
+completely different product arrived instead of the headphones. want to return it.,Wrong Product,train
+"The sneakers is much too small, I need a bigger size. Please help.",Sizing,train
+"Galat item mila, mera shirt nahi hai yeh. Please help.",Wrong Product,train
+The package arrved 11 days after the promised date. Want to return it.,Late Delivery,train
+"11 din der se aaya parcel, delivery late thi. Want to return it.",Late Delivery,train
+"Size chart was wrong, the dress does not fit properly. Not happy.",Sizing,train
+"My order is still not delivered, it is 3 days overdue. Please refund.",Late Delivery,train
+"My order is still not delivered, it is 2 days overdue. Please refund.",Late Delivery,train
+"यह जूते बहुत बड़े हैं, फिट नहीं हो रहे। want to return it.",Sizing,train
+"mera shoes bahut tight hai, size fit nahi hua. please refund.",Sizing,train
+"jacket a size chhota nikla, return karna hai.",Sizing,train
+"Stitching came apart on the kurta, it looks defective. Want to return it.",Damaged Item,train
+"Received someone else's order, this is not my watch. Please refund.",Wrong Product,train
+"Yeh sneakers bahut bada hai, mujhe chhota size chahiye. Very disappointed.",Sizing,train
+"size galat hai, shirt fitting mein nahi aaya.",Sizing,train
+The shirt is a size smaller than the label says.,Sizing,train
+"The dress came with a dent and loose parts, clearly damaged. Please refund.",Damaged Item,train
+"నా షర్ట్ చాలా బిగుతుగా ఉంది, సైజ్ సరిపోలేదు. Thanks.",Sizing,train
+The mixer grinder was leaking and the seal was broken on arrival. Thanks.,Damaged Item,train
+"Please let me exchange for a larger size, the shoes is tight. Not happy.",Sizing,train
+The jeans is defective and stopped working after one day. Very disappointed.,Damaged Item,train
+"mera laptop sleeve toota hua aaya, packing kharab thi. please refund.",Damaged Item,train
+"The package had the wrong size variant and wrong item, not my shoes. Want to return it.",Wrong Product,train
+"Shipping took far too long, the watch reached after the festival.",Late Delivery,train
+"Mera t-shirt bahut tight hai, size fit nahi hua. Please help.",Sizing,train
+"stitching came apart on the jeans, it looks defective. thanks.",Damaged Item,train
+"Yeh shirt bahut bada hai, mujhe chhota size chahiye. Please refund.",Sizing,train
+"Please let me exchange for a larger size, the jacket is tight. Please help.",Sizing,train
+"Received someone else's order, this is not my jacket.",Wrong Product,train
+It was supposed to arrive last week but came 4 days late. Please refund.,Late Delivery,train
+I ordered a red jacket but received a grey one. Not happy.,Wrong Product,train
+"Mera dress bahut tight hai, size fit nahi hua. Very disappointed.",Sizing,train
+"Naa shoes size chala pedda undi, fit avvaledu.",Sizing,train
+"The package had the wrong size variant and wrong item, not my headphones. Please help.",Wrong Product,train
+"The package had the wrong sizevariant and wrong item, not my headphones.",Wrong Product,train
+"Product defective hai, water bottle kaam nahi kar raha. Very disappointed.",Damaged Item,train
+"kurta ka size chhota nikla, return karna hai. Thanks.",Sizing,train
+"Item is faulty, th jeans does not turn on at all. Want to return it.",Damaged Item,train
+"Yeh t-shirt bahut bada hai, mujhe chhota size chahiye. Very disappointed.",Sizing,train
+"The headphones came too late for the event, delivery was sow. Please refund.",Late Delivery,train
+The sneakers is a size smaller than the label says. Want to return it.,Sizing,train
+"3 din der se aaya parcel, delivery late thi.",Late Delivery,train
+"Stitching came apart on the jacket, it looks defective. Not happy.",Damaged Item,train
+"naaku jeans damage ayyi vacchndi, broken undi. please help.",Damaged Item,train
+"Received a broken water bottle, it was damaged in transit. Want to return it.",Damaged Item,train
+I ordered a white kurta but received a grey one. Not happy.,Wrong Product,train
+"Fit is terrible, the t-shirt is baggy around thechest.",Sizing,train
+The package arrived 5 days after the promised date.,Late Delivery,train
+the shoes is defective nd stopped working after one day.,Damaged Item,train
+"delivery was very late, i waited 9 days extra. want to return it.",Late Delivery,train
+There is a tear and a big scratch on the jens. Please help.,Damaged Item,train
+The laptop sleeve was leaking and the seal wa broken on arrival.,Damaged Item,train
+I ordered a blue dress but received a black one. ot happy.,Wrong Product,train
+"Tracking has not moved for 8 days, the deliveryis delayed. Please refund.",Late Delivery,train
+"Delivery was very late, I waited 2 days extra. Very disappointed.",Late Delivery,train
+the shoes in the box is a different model than the one on the order.,Wrong Product,train
+"Fit is terrible, the t-shirt is baggy aroundthe chest.",Sizing,train
+Courier delayed the parcel by 7 days with no update. Thanks.,Late Delivery,train
+I ordered a grey sneakers but received a white one. Not happy.,Wrong Product,train
+The t-shirt is too tight and does not fit me.,Sizing,train
+"Yeh shoes bahut bada hai, mujhe chhota size chahiye. Want to return it.",Sizing,train
+"The screen of the phone case is cracked, very poor packing. Very disappointed.",Damaged Item,train
+"The package had the wrong size variant and wrong item, not my phone case. Please help.",Wrong Product,train
+"shipping took far too long, the t-shirt reached after the festival.",Late Delivery,train
+Courier delayed the parcel by 2 days with no update. Not happy.,Late Delivery,train
+"Received a broken phone case, it was damaged in transit. Thanks.",Damaged Item,train
+I ordered my usual size but the shoes is way too big. Please refund.,Sizing,train
+promised two day delivery but it took 4 days. not happy.,Late Delivery,train
+I ordered a green shirt but received a black one. Very disappointed.,Wrong Product,train
+The package arrived 10 days after the promised date. Very disappointed.,Late Delivery,train
+The shoes is too tight and does not fit me. Not happy.,Sizing,train
+"mera order abhi tak nahi aaya, delivery bahut late hui. please refund.",Late Delivery,train
+"The screen of the water bottle is cracked, very poor packing. Please refund.",Damaged Item,train
+"kurta damaged mila, bilkul kharab product hai. Want to return it.",Damaged Item,train
+there is a tear and a big scratch on the headphones.,Damaged Item,train
+There is a tear and a big scrath on the t-shirt.,Damaged Item,train
+"too short in length, the shoes does not fit my height. want to return it.",Sizing,train
+The shoes was leaking and the seal was broken on arrival. Want to return it.,Damaged Item,train
+"Order mismatch, I got a watch instead of a hoes. Thanks.",Wrong Product,train
+Completely different product arrived instead of the laptop sleeve. Please help.,Wrong Product,train
+"Delivered way past the expected date, no longer needed the t-shirt. Want to return it.",Late Delivery,train
+the jeans is a size smaller than the label says. please help.,Sizing,train
+"Mera laptop sleeve toota hua aaya, packing kharab thi. Not happy.",Damaged Item,train
+"item is faulty, the phone case does not turn on at all. not happy.",Damaged Item,train
+"6 din der se aaya parcel, delivery late thi. very disappointed.",Late Delivery,train
+"shipping took far too long, the laptop sleeve reached after the festival. want to return it.",Late Delivery,train
+"mera phone case toota hua aaya, packing kharab thi.",Damaged Item,train
+"The t-shirt runs small, sleeves and waist are too tight.",Sizing,train
+"Shipping took far too long, the shoes reached after the festival. Please refund.",Late Delivery,train
+"Please let me exchange for a larger size, the shirt is tight. Please refund.",Sizing,train
+"Galat item mila, mera water bottle nahi hai yeh. Please help.",Wrong Product,train
+"Received someone else's order, this is not my jeans.",Wrong Product,train
+I ordered white jeans but got the wrong colour and design. Want to return it.,Wrong Product,train
+The laptop sleeve in the box is a different model than the one on the order. Not happy.,Wrong Product,train
+"Item is faulty, the laptop sleeve does not turn on at all.",Damaged Item,train
+"Item is faulty, the headphones does not turn on at all. Not happy.",Damaged Item,train
+"My order is still not delivered, it is 2 days overdue.",Late Delivery,train
+"shipping took far too long, the kurta reached after te festival.",Late Delivery,train
+"11 din der se aaya parcel, delivery late thi.",Late Delivery,train
+"నాకు వచ్చిన వస్తువు విరిగిపోయి ఉంది, పాడపోయింది. want to return it.",Damaged Item,train
+"Yeh jeans bahut bada hai, mujhe chhota size chahiye. Please help.",Sizing,train
+"Naa shirt size chala pedda undi, fit avvaledu.",Sizing,train
+i ordered white shoes but got the wrong colour and design.,Wrong Product,train
+"मेरी शर्ट बहुत तंग है, साइज़ ठीक नहीं है। Vry disappointed.",Sizing,train
+"Order mismatch, I got a jeans instead of a jacket. Please help.",Wrong Product,train
+"Deliverywas very late, I waited 4 days extra. Not happy.",Late Delivery,train
+Promised two day delivery but it took 8 days.,Late Delivery,train
+"Size chart was wrong, the kurta does not fit properly. Please refund.",Sizing,train
+"My order is still not delivered, it is 10 days overdue. Thanks.",Late Delivery,train
+i ordered my usual size but the shoes is way too big. please refund.,Sizing,train
+"ऑर्डर बहुत देर से पहुंचा, डिलीवरी लेट ह गई। Want to return it.",Late Delivery,train
+"dress damaged mila, bilkul kharab product hai.",Damaged Item,train
+"Received a broken dress, it was damaged in transit. Not happy.",Damaged Item,train
+"Item is faulty, the mixer grinder does not turn on at all.",Damaged Item,train
+"Received someone else's order, this is notmy shoes. Want to return it.",Wrong Product,train
+The package arrived 10 days after the promised date.,Late Delivery,train
+Packaging was crushed and the bag is broken. Please refund.,Damaged Item,train
+"Received someone else's order, this is not my dress. Want to return it.",Wrong Product,train
+"Size chart was wrong, the sneakers does not fit properly. Thanks.",Sizing,train
+"The package had the wrong size variant and wrong item,not my t-shirt. Very disappointed.",Wrong Product,train
+Completely different product arrived instead of the shirt. Please help.,Wrong Product,train
+I ordered a white shoes but received a black one.,Wrong Product,train
+"order mismatch, i got a laptop sleeve instead of a shirt. want o return it.",Wrong Product,train
+"Mera sneakers bahut tight hai, size fit nahi hua. Please refund.",Sizing,train
+The headphones in the box is a different model than the one on the order. Not happy.,Wrong Product,train
+"The screen f the headphones is cracked, very poor packing.",Damaged Item,train
+Maine grey kurta order kiya tha lekin galat product aaya.,Wrong Product,train
+Promised two day delivery but it took 7 days. Please help.,Late Delivery,train
+"Tracking has not moved for 9 days, the delivery is delayed. Want to return it.",Late Delivery,train
+"Wrong item delivered, I asked for a headphones and got a different product. Not happy.",Wrong Product,train
+"My order is still not delivered, it is 10 daysoverdue.",Late Delivery,train
+Maine red jeans order kiya tha lekin galat product aaya.,Wrong Product,train
+"Too short in length, the jeans does not fit my height. Thanks.",Sizing,train
+The shirt was leaking and the seal was broken on arrival.,Damaged Item,train
+"Size chart was wrong, the t-shirt does not fit properly. Want to return it.",Sizing,train
+Completely different product arrived instead of the sneakers. Please help.,Wrong Product,train
+"Tracking has not moved for 10 days, the delivery is delayed. Please refund.",Late Delivery,train
+"यह जूते बहुत बड़े हैं, फिट नहीं हो रहे। please refund.",Sizing,train
+"Size galat hai, shoes fitting mein nahi aaya. Pleasehelp.",Sizing,train
+Promised two day delivery but it took 4days. Please refund.,Late Delivery,train
+packaging was crushed and the laptop sleeve is broken.,Damaged Item,train
+"My order is still not delivered, it is 8 days verdue. Very disappointed.",Late Delivery,train
+"The package had the wrong size variant and wrong item, not my jacket.",Wrong Product,train
+It was supposed to arrive last week but came 4 days late. Not happy.,Late Delivery,train
+"Please let me exchange for a larger size, the jeans is tight. Very disappointed.",Sizing,train
+"Delivery was very late, I aited 8 days extra.",Late Delivery,train
+Promised two day delivery but it took 5 days.,Late Delivery,train
+The laptop sleeve was leaking and the seal was broken on arrival. Want to return it.,Damaged Item,train
+"Received a broken headphones, it was damaged in transit. Not happy.",Damaged Item,train
+"Stitching came apart on the jacket, it looks defective. Please refund.",Damaged Item,train
+"Item is faulty, the watch does not turn on at all.",Damaged Item,train
+"Mera headphones toota hua aaya, packing kharab thi.",Damaged Item,train
+"They sent me the wrong water bottle, not what I ordered.",Wrong Product,train
+I ordered a blueshirt but received a red one.,Wrong Product,train
+"wrong item delivered, i asked for a dress and got a different product.",Wrong Product,train
+The water bottle in the box is a different model than the one on the order. Want to return it.,Wrong Product,train
+The water bottle in the box is a different model than the one on the order. Please help.,Wrong Product,train
+"Size galat hai, t-shirt fitting mein nahi aaya. Very disappointed.",Sizing,train
+Courier delayed the parcel by 4 days with no update.,Late Delivery,train
+"Galat item mila, mera laptop sleeve nahi hai yeh. Thanks.",Wrong Product,train
+The wach is defective and stopped working after one day.,Damaged Item,train
+"item is faulty, the mixer grinder does not turn on at all. please help.",Damaged Item,train
+I ordered a white shirt but received a blue one. Please help.,Wrong Product,train
+"Tracking has not moved for 9 days, the delivery is delayed. Not happy.",Late Delivery,train
+"shippin took far too long, the bag reached after the festival. want to return it.",Late Delivery,train
+"Received someone else's order, this is not my laptop sleeve. Want to return it.",Wrong Product,train
+"मैंने काली शर्ट मंगाई थी लेकिन सफेद आई, गलत सामान मिला।",Wrong Product,train
+There is a tear and a big scratch onthe laptop sleeve.,Damaged Item,train
+"The screen of the dress is cracked, very poor packing. Want to return it.",Damaged Item,train
+"Delivered way past the expected date, no longer needed the shirt. Please help.",Late Delivery,train
+"They sent me the wrong shoes, not what I ordered. Tanks.",Wrong Product,train
+The watch was leaking and the seal was broken on arrival.,Damaged Item,train
+"Product defective hai, watch kaam nahi kar raha.",Damaged Item,train
+The package arrived 9 days after the promised date. Want to return it.,Late Delivery,train
+"Tracking has not moved for 11 days, the delivery is delayed. Please help.",Late Delivery,train
+"the package had the wrong size variant and wrong item, not my jeans. please refund.",Wrong Product,train
+"They sent me the wrong jacket, not what I ordered.",Wrong Product,train
+The kurta is too loose and large for me.,Sizing,train
+Completely different product arrived instead of the jeans. Please help.,Wrong Product,train
+"Mera jeans bahut tight hai, size fit nahi hua. Please refund.",Sizing,train
+"पार्सल अभी तक नहीं आया, बहुत देरी हुई।",Late Delivery,train
+"Fit is terrible, the sneakers is baggy around the chest. Not happy.",Sizing,train
+"Order mismatch, I got a water bottle instead of a shoes.",Wrong Product,train
+The shoes is too loose and large for me. Thanks.,Sizing,train
+"The screen of the jacket is cracked, very poor packing.",Damaged Item,train
+The package arrived 6 days after the promised date. Not happy.,Late Delivery,train
+"Mera order abhi tak nahi aaya, delivery bahut late hui. Thanks.",Late Delivery,train
+"Size chart was wrong, the kurta does not fit properly Very disappointed.",Sizing,train
+"order mismatch, i got a headphones instead of a sneakers. very disappointed.",Wrong Product,train
+"पार्सल अभी तक नहीं आया, बहुत देरी हुई। Please help.",Late Delivery,train
+The dress is too loose and large for me. Please refund.,Sizing,train
+"Stitching came apart on the water bottle, it looks defective.",Damaged Item,train
+"पार्सल अभी तक नहीं आया, बहु देरी हुई।",Late Delivery,train
+"Delivery mein bahut der ho gayi, samay par nahi mila. Please efund.",Late Delivery,train
+It was supposed to arrive last week but came 12 days late. Thanks.,Late Delivery,train
+I ordered my usual size but the kurta is way too big.,Sizing,train
+The phone case is defective and stopped working after one day. Please help.,Damaged Item,train
+"The package had the wrong size variant and wrong item, not my water bottle. Please refund.",Wrong Product,train
+"गलत प्रोडक्ट डिलीवर हुआ, यह मेरा ऑर्डर नहीं है। Please refund.",Wrong Product,train
+"पार्सल अभी तक नहीं आया, बहुत देरी हुई। Thanks.",Late Delivery,train
+Completely different product arrived instead of the watch. Please help.,Wrong Product,train
+"Galat item mila, mera phone case nahi hai yeh.",Wrong Product,train
+i ordered bue sneakers but got the wrong colour and design.,Wrong Product,train
+"Delivery was very late, I waited 7 days extra.",Late Delivery,train
+"Yeh shoes bahut bada hai, mujhe chhota size chahiye. Thanks.",Sizing,train
+"The package had the wrong size variant and wrong item, not my shirt. Very disappointed.",Wrong Product,train
+It was supposed to arrive last week but came 2 days late. Please help.,Late Delivery,train
+"The watch came with a dent and loose parts, clearly damaged. Want to return it.",Damaged Item,train
+The bag arrived cracked and the box was dmaged.,Damaged Item,train
+The jeans is too tight and doe not fit me. Want to return it.,Sizing,train
+"product defective hai, kurta kaam nahi kar raha.",Damaged Item,train
+Completely different product arrived instead of the shoes. Not happy.,Wrong Product,train
+"shirt ka size chhoa nikla, return karna hai. Not happy.",Sizing,train
+"wrong item delivered, i asked for a mixer grinder and got a different product. very disappointed.",Wrong Product,train
+"Delivery was very late, I waited 7 day extra. Want to return it.",Late Delivery,train
+"Size chart was wrong, the shoes does not fit properly. Please refund.",Sizing,train
+Promised two day delivery but it took 3 ays.,Late Delivery,train
+"Yeh jacket bahut bada hai, mujhe chhota size chahiye. Please refund.",Sizing,train
+"Size chart was wrong, the jeans does not fit properly. Thanks.",Sizing,train
+the water bottle is defective and stopped working after one day.,Damaged Item,train
+"Naa order inka raledu, chala late ayyini. Please help.",Late Delivery,train
+the dress arrived cracked and the box was damaged.,Damaged Item,train
+"The screen of the mixer grinder is cracked, very poor packing.",Damaged Item,train
+"please let me exchange for a larger sze, the t-shirt is tight. thanks.",Sizing,train
+The jeans is a size smaller than the label says.,Sizing,train
+"Seller shipped an incorrect item, this is not the dress I bought. Please help.",Wrong Product,train
+"Too short in length, the t-shirt does not fit my height.",Sizing,train
+There is a tear and a big scrath on the shoes. Thanks.,Damaged Item,train
+"naa order nka raledu, chala late ayyindi.",Late Delivery,train
+"Received someone else's order, this is not my jacket. Please help.",Wrong Product,train
+I ordered red jacket but got the wrong colour and design. Want to return it.,Wrong Product,train
+"Mera jeans toota hua aaya, packing kharab thi. Please refund.",Damaged Item,train
+"9 din der se aaya parcel, delivery late thi.",Late Delivery,train
+"8 din der se aaya parcel, delivery late thi. Please help.",Late Delivery,train
+"Delivery was very late, I waited 3 days extra.",Late Delivery,train
+It was supposed to arrive last week but came 6 days late. Thanks.,Late Delivery,train
+"my order is still not delivered, it is 2 days overdue.",Late Delivery,train
+"Received someone else's order, this is not my water bottle. Want to return it.",Wrong Product,train
+Courier delayed the parcel by 4 days with no update. Want to return it.,Late Delivery,train
+The t-shirt is a size smaller than the label says.,Sizing,train
+the shirt is a size smaller than the label says. very disappointed.,Sizing,train
+the jacket was leaking and the seal was broken on arrival. please help.,Damaged Item,train
+Completely different product arrived instead of the shirt. Please refund.,Wrong Product,train
+"Wrong item delivered, I asked for a laptop sleeve and got a different product.",Wrong Product,train
+"पार्सल अभी तक नहीं आया, बहुत देरी हुई। Want to return it.",Late Delivery,train
+"naa t-shirt size chala pedda undi, fit avvaledu. very disappointed.",Sizing,train
+Completely different product arrived instead of the shoes. Please help.,Wrong Product,train
+"received a broken laptop sleeve, it was damaged in transit.",Damaged Item,train
+"The jeans is much too small, I need a bigger size. Want to return it.",Sizing,train
+"Delivered way past the expected date, no longer needed the t-shirt. Very disappointed.",Late Delivery,train
+The package arrived 10 days after the promised date. Want to return it.,Late Delivery,train
+"jacket ka size chota nikla, return karna hai.",Sizing,train
+"5 din der se aaya parcel, delivery late thi. Very disappointed.",Late Delivery,train
+"मेरी शर्ट बहुत तंग है, साइज़ ठीकनहीं है। Thanks.",Sizing,train
+Promised two day delivery but it took 4 days.,Late Delivery,train
+"the mixer grinder came with a dent and loose parts, clearly damaged. want to return it.",Damaged Item,train
+"Item is faulty, the dress does not turn on at all. Not happy.",Damaged Item,train
+"the kurta is much too small, i need a bigger size. please help.",Sizing,train
+"Size chart was wrong, the sneakers does not fit properly. Please refund.",Sizing,train
+"naaku jeans damag ayyi vacchindi, broken undi. thanks.",Damaged Item,train
+The bag in the box is a different model than the one on the order. Please help.,Wrong Product,train
+"Received a broken sneakers, it was damaged in transit. Want to return it.",Damaged Item,train
+"size chart was wrong, the shoes does not fit properly.",Sizing,train
+"Mera jeans toota hua aaya, packing karab thi. Please help.",Damaged Item,train
+"received a broken shirt, it was damaged in transit.",Damaged Item,train
+"Tracking has not moved for 7 days, the delivery is delayed. Not happy.",Late Delivery,train
+"mera sneakers bahut tight hai, size fit nahi hua. thanks.",Sizing,train
+"Size galat hai, jacket fitting mein nahi aaya. Please help.",Sizing,train
+"मैंने काली शर्ट मंगाई थी लेकिन सफेद आई, गलत सामान मिला। Very disappointed.",Wrong Product,train
+"mera sneakers bahut tight hai, size fit nahi hua.",Sizing,train
+"Tracking has not moved for 11 days, the delivery is delayed. Please refund.",Late Delivery,train
+"నా షర్ట్ చాలా బిగుతుగా ఉంది, సైజ్ సరిపోలేదు. very disappointed.",Sizing,train
+the package arrived 7 days after the promised date. very disappointed.,Late Delivery,train
+"Seller shipped an incorrect item, this is not the jacket I bought.",Wrong Product,train
+The mixer grinder was leaking and the seal was broken on arrival. Please help.,Damaged Item,train
+The jeans is too tight and does not fit me. Very disappointed.,Sizing,train
+"The watch came with a dent and loose parts, clearly damaged. Thanks.",Damaged Item,train
+"The screen of the jeans is cracked, very poor packing.",Damaged Item,train
+"Naaku t-shirt damage ayyi vacchindi, broken undi. Thanks.",Damaged Item,train
+"Fit is terrible, the sneakers is baggy around the chest. Please help.",Sizing,train
+"The screen of the shoes is cracked, very poor packing. Not happy.",Damaged Item,train
+"too short in length, the t-shirt does not fit my height.",Sizing,train
+"प्रोडक्ट टूटा हुआ आया, बिल्कुल खराब है। Very disappointed.",Damaged Item,train
+Completely different product arrived instead of the bag.,Wrong Product,train
+the watch arrived cracked and the box was damaged.,Damaged Item,train
+"my order is still not delivered, it is 11 days overdue. want to return it.",Late Delivery,train
+I ordered red t-shirt but got the wrong colour and design.,Wrong Product,train
+"size chart was wrong, the kurta does not fit poperly. want to return it.",Sizing,train
+"Item is faulty, the t-shirt does not turn on at all. Please help.",Damaged Item,train
+"The kurta runs small, sleeves and waist are oo tight.",Sizing,train
+I ordered a green jacket but received a blue one. Thanks.,Wrong Product,train
+"shoes ka size chhota nikla, return karna hai. Want to return it.",Sizing,train
+"Too short in length, the t-shirt does not fit my height. Thanks.",Sizing,train
+"मेरी शर्ट बहुत तंग है, साज़ ठीक नहीं है।",Sizing,train
+"Please let me exchange for a larger size, the dress is tight. Please refund.",Sizing,train
+"Size galat hai, shoes fitting mein nahi aaya.",Sizing,train
+There is a tear and a big scratch on the dress. Very disappointed.,Damaged Item,train
+"मैंने काली शर्ट मंगाई थी लेकिन सफेद आई, गलत सामान मिला। Not happy.",Wrong Product,train
+"Received someone else's ordr, this is not my dress. Please refund.",Wrong Product,train
+"Received someone else's order, this is not my phone case.",Wrong Product,train
+"गलत प्रोडक्ट डिलीवर हुआ, यह मेरा ऑर्डर नहीं है। Want to return it.",Wrong Product,train
+The package arrived 10 days after the promised date. Thanks.,Late Delivery,train
+"The t-shirt came with a dent and loose parts, clearly damaged. Very disappointed.",Damaged Item,train
+"Delivered way past the expcted date, no longer needed the watch. Thanks.",Late Delivery,train
+"fit is terrible, the dress is baggy around the chest. very disappointed.",Sizing,train
+"Galat item mila, mera t-shirt nahi hai yeh. Please refund.",Wrong Product,train
+It was supposed to arrive last week but came 5 days late.,Late Delivery,train
+"Item is faulty, the shoes does not turn on at all.",Damaged Item,train
+"The package had the wrong size variant and wrong item, not my watch. Please refund.",Wrong Product,train
+"Delivery was very late, I waited 2 days extra.",Late Delivery,train
+The jacket is defective and stoppd working after one day. Please help.,Damaged Item,train
+"मेरी शर्ट बहुत तंग है, साइज़ठीक नहीं है।",Sizing,train
+"Wrong item delivered, I asked for a mixer grinder and got a different product. Please help.",Wrong Product,train
+"Tracking has not moved for 3 days, the delivery is delayed. Please help.",Late Delivery,train
+"Seller shipped an incorrect item, this is not the t-shirt I bought.",Wrong Product,train
+It was supposed to arrive last week but came 5 days late. Not happy.,Late Delivery,train
+"Galat item mila, mera laptop leeve nahi hai yeh.",Wrong Product,train
+There is a tear and a big scratch on the water bottle. Want to return it.,Damaged Item,train
+"They sent me the wrong t-shirt, not what I ordered. Very disappointed.",Wrong Product,train
+"Too shot in length, the shoes does not fit my height. Please refund.",Sizing,train
+I ordered blue jacket but got the wrong colour and design.,Wrong Product,train
+"Wrong item delivered, I asked for a dress and got a different product.",Wrong Product,train
+నేను నల్ల షూస్ ఆరడర్ చేశాను కానీ తెల్ల సాండల్స్ వచ్చాయి. Very disappointed.,Wrong Product,train
+"the jacket is much too small, i need a bigger size. want to return it.",Sizing,train
+"Mera jacket bahut tight hai, size fit nahi hua. Please refund.",Sizing,train
+"12 din der se aaya parcel, delivery late thi. Please refund.",Late Delivery,train
+"Received someone else's order, this is not my laptop sleeve. Please refund.",Wrong Product,train
+"Fit is terrible, the shirt is baggy around the chest. Want to return it.",Sizing,train
+"Mera t-shirt bahut tight hai, size fit nahi hua. Not happy.",Sizing,train
+The mixer grinder is defective and stopped working after one day. Please refund.,Damaged Item,train
+"यह जूते बहुत बड़े हैं, फिट नहीं हो रहे। Please refund.",Sizing,train
+"Product defective hai, bag kaam nahi kar raha.Not happy.",Damaged Item,train
+"Item is faulty, the jacket does not turn on at all.",Damaged Item,train
+"The shoes is much too small, I need a bigger size. Very disappointed.",Sizing,train
+"They sent me the wrong watch, not what I ordered. Please refund.",Wrong Product,train
+"The bag came with a dent and loose parts, clearlydamaged. Please refund.",Damaged Item,train
+The dress arrived cracked and the box was damaged. Very disappointed.,Damaged Item,train
+"naaku wrong item vacchindi, nenu order chesindi kaadu. very disappointed.",Wrong Product,train
+डिब्बाटूटा हुआ था और सामान खराब निकला।,Damaged Item,train
+Completely different product arrived instead of the mixer grinder. Very disappointed.,Wrong Product,train
+"డెలివరీ చాలా ఆలస్యంగా వచ్చింది, చెప్పిన తేదీకి రాలేదు. Please help.",Late Delivery,train
+डिब्बा टूटा हुआ था और सामान खराब निकला। very isappointed.,Damaged Item,train
+"Order mismatch, I got a bag instead of a kurta.",Wrong Product,train
+"shirt ka size chhota nikla, return karna hai. Very disappointed.",Sizing,train
+there is a tear and a big scratch on the kurta. please help.,Damaged Item,train
+"Size galat hai, dress fitting mein nahi aaya.",Sizing,train
+"The package had the wrong size variant and wrong item, not my kurta. Please help.",Wrong Product,train
+"Galat item mila, mera jacket nahi hai yeh. Please help.",Wrong Product,train
+"sneakers ka size chhota nikla, return karna hai. Thanks.",Sizing,train
+"Product defective hai, phone case kaam nahi kar raha. Thanks.",Damaged Item,train
+completely different product arrived instead of the headphones. please help.,Wrong Product,train
+"mera t-shirt bahut tight hai, size fit nahi hua. not happy.",Sizing,train
+The jacket is too tight and does not fit me. Please help.,Sizing,train
+"5 din der se aaya parcel, delivery late thi.",Late Delivery,train
+"headphones damaged mila, bilkul kharab product hai. not happy.",Damaged Item,train
+"నా షర్ట్ చాలా బిగుతుగా ఉంది, సైజ్ సరిపోలేదు. thanks.",Sizing,train
+"Shipping took far too long, the dress reached after the festival. Thanks.",Late Delivery,train
+"item is faulty, the water bottle does not turn on at all. thanks.",Damaged Item,train
+"Product defective hai, kurta kaam nahi kar raha.",Damaged Item,train
+"Deliver mein bahut der ho gayi, samay par nahi mila. Thanks.",Late Delivery,train
+"मेरी शर्ट बहुत ंग है, साइज़ ठीक नहीं है। Not happy.",Sizing,train
+"Order mismatch, I got a dress instea of a shoes. Thanks.",Wrong Product,train
+"यह जूते बहुत बड़े हैं, फिट नहीं हो रहे। thanks.",Sizing,train
+"Tracking has not moved for 5 days, the delivery is delayed. Very disappointed.",Late Delivery,train
+i ordered a blue t-shirt but received a red one. please help.,Wrong Product,train
+Promised two daydelivery but it took 6 days.,Late Delivery,train
+"shippng took far too long, the shirt reached after the festival. please help.",Late Delivery,train
+"The package had the wrong size variant and wrong item, not my sneakers. Thanks.",Wrong Product,train
+"the package had the wrong size variant and wrong item, not my jeans. please help.",Wrong Product,train
+"delivery mein bahut der ho gayi, samay par nahi mila. please refund.",Late Delivery,train
+"Stitching came apart on the dress, it looks defective.",Damaged Item,train
+It was supposed to arrive last week but came 10 days late.,Late Delivery,train
+Packaging was crushed and the shoes is broken. Thanks.,Damaged Item,train
+The kurta arrived craked and the box was damaged. Thanks.,Damaged Item,train
+"Naa sneakers size chala pedda undi, fit avvaledu. Please refund.",Sizing,train
+The package arrived 11 days after the promised date. Please help.,Late Delivery,train
+"seller shipped an incorrect item, this is not the water bottle i bought.",Wrong Product,train
+"Fit is terrible, the dress is baggy around the chest. Want to return it.",Sizing,train
+The water bottle is defective and stopped working after one day. Please refund.,Damaged Item,train
+"Seller shipped an incorrect item, this is not the shirt I bought.",Wrong Product,train
+"Size galat hai, sneakers fitting mein nahi aaya.",Sizing,train
+"Product defective hai, jacket kaamnahi kar raha. Very disappointed.",Damaged Item,train
+डिब्बा टूटा हुआ था और सामान खराब निकला। Want to return it.,Damaged Item,train
+"The screen of the phone case is cracked, very poor packing. Thanks.",Damaged Item,train
+Packaging was crushed and the jeans is broken.,Damaged Item,train
+The kurta is too loose and large for me. Very disappointed.,Sizing,train
+"Order mismatch, I got a sneakers instead of a shoes. Thanks.",Wrong Product,train
+"The jacket is much too small, I need a bigger size.",Sizing,train
+Completely different product arrived instead of the phone case. Very disappointed.,Wrong Product,train
+Packaging was crushed and the headphones is broken. Please help.,Damaged Item,train
+The watch arrived cracked and the box was damaged. Thanks.,Damaged Item,train
+"9 din der se aaya parcel, delivery late thi. please refund.",Late Delivery,train
+"naau water bottle damage ayyi vacchindi, broken undi. not happy.",Damaged Item,train
+Packaging was crushed and the jacket is broken.,Damaged Item,train
+the dress arrived cracked and the box was dmaged.,Damaged Item,train
+The shirt is too tight and does not fit me.,Sizing,train
+Promised two day delivery but it took 6 days. Very disappointed.,Late Delivery,train
+Maine blue jeans order kiya tha lekin galat product aaya. Not happy.,Wrong Product,train
+"naa shirt size chala pedda undi, fit avvaledu. want to return it.",Sizing,train
+"Seller shipped an incorrect item, this is not the kurta I bought. Thanks.",Wrong Product,train
+"item is faulty, the watch does not turn on at all. want to return it.",Damaged Item,train
+"Stitching came apart on the jeans, it looks defective.",Damaged Item,train
+"Product defective hai, shirt kaam nahi kar raha. Please help.",Damaged Item,train
+"Mera mixer grinder toota hua aaya, packing kharab thi.",Damaged Item,train
+"Order mismatch, I got a shirt instead of a sneakers. Please help.",Wrong Product,train
+The package arrived 3 days after the promised date. Please help.,Late Delivery,train
+"The screen of the phone case is cracked, very poor packing. Please refund.",Damaged Item,train
+"The jeans runs small, sleeves and waist are too tight. Thanks.",Sizing,train
+It was supposed to arrive last week but came 12 days late.,Late Delivery,train
+"The headphones came with a dent and loose parts, clearly damaged. Not happy.",Damaged Item,train
+"yeh t-shirt bahut bada hai, mujhe chhota size chahiye. please help.",Sizing,train
+"Too short in length, the shirt does not fit my height. Not happy.",Sizing,train
+"Seller shipped an incorrect item, this is not the kurta I bought. Want to return it.",Wrong Product,train
+"The kurta came too late for the event, delivery was slow. Want to return it.",Late Delivery,train
+"sneakers ka size chhota nikla, return karna hai. not happy.",Sizing,train
+I ordered my usual size but the jacket is way too big. Want to return it.,Sizing,train
+"Shipping took far too long, the water bottle reached after the festival. Want to return it.",Late Delivery,train
+"The shirt is much too small, I need a bigger size. Not happy.",Sizing,train
+"Tracking has not moved for 12 days, the delivery is delayed.",Late Delivery,train
+"product defective hai, sneakes kaam nahi kar raha. please help.",Damaged Item,train
+The t-shirt in the box is a different model than the one on the order.,Wrong Product,train
+"The jacket came too late for the event, delivery was slow. Want to return it.",Late Delivery,train
+"Order kuch aur tha, kuch aur bhej diya. Not happy.",Wrong Product,train
+"The kurta is much too small, I need a bigger size.",Sizing,train
+Packaging was crushed and the kurta is broken. Please refund.,Damaged Item,train
+I ordered my usual size but the sneakers is way too big. Want to return it.,Sizing,train
+The sneakers is too tight and does not fit me. Want to return it.,Sizing,train
+The bag was leaking and the seal was broken on arrival. Please refund.,Damaged Item,train
+Maine blue jacket order kiya tha lekin galat product aaya. Not happy.,Wrong Product,train
+"The kurta came too late for he event, delivery was slow.",Late Delivery,train
+"Galat item mila, mera sneakers nahi hai yeh. Not happy.",Wrong Product,train
+"Delivered way past the expected date, no longer needed the t-shirt. Please refund.",Late Delivery,train
+Maine blue kurta order kiya tha lekin galat product aaya. Not happy.,Wrong Product,train
+"jacket damaged mila, bilkul kharab product hai.",Damaged Item,train
+"The headphones came too late for the event, delivery was slow.",Late Delivery,train
+"The sneakers came with a dent and loose parts, clearly damaged. Very disappointed.",Damaged Item,train
+I ordered a black jeans but received a green one.,Wrong Product,train
+Packaging was crushed and te shirt is broken. Please help.,Damaged Item,train
+"Size chart was wrong, the shirt does not fit properly. Please help.",Sizing,train
+"Shipping took far too long, the jeans reached after the festival. Not happy.",Late Delivery,train
+"The package had the wrong size variant and wrong item, not my bag. Thanks.",Wrong Product,train
+the kurta arrived cracked and the box was damaged. not happy.,Damaged Item,train
+"Naa shoes size chala pedda undi, fit avvaledu. Want to return it.",Sizing,train
+"Received a broken jeans, it was damaged in transit. Very disappointed.",Damaged Item,train
+I ordered a red dress but received a grey one.,Wrong Product,train
+"Product defective hai, jacketkaam nahi kar raha.",Damaged Item,train
+"Order mismatch, I got a dress instead of a t-shirt.",Wrong Product,train
+"laptop sleeve damaged mila, bikul kharab product hai. Please help.",Damaged Item,train
+The shirt is a size smaller than the label says. Please refund.,Sizing,train
+"Naaku watch damage ayyi vacchindi, broken undi. Please help.",Damaged Item,train
+"They sent e the wrong dress, not what I ordered. Very disappointed.",Wrong Product,train
+"My order is still not delivered, it is 5 days overdue. Please help.",Late Delivery,train
+"Too short in length, the sneakers does not fit my height. Want to return it.",Sizing,train
+The shoes is a size smaller than the label says. Very disappointed.,Sizing,train
+"पार्सल अभी तकनहीं आया, बहुत देरी हुई। not happy.",Late Delivery,train
+Promised two day delivery but it took 5 days. Very disappointed.,Late Delivery,train
+"size galat hai, jeans fitting mein nahi aaya. please help.",Sizing,train
+నేను నల్ల షూస్ ఆర్డర్ చేశాను కానీ తెల్ల సాండల్స్ వచ్చాయి. Please refnd.,Wrong Product,train
+"order mismatch, i got a dress instead of a jeans. very disappointed.",Wrong Product,train
+I ordered a grey t-shirt but received a green one. Please help.,Wrong Product,train
+"10 din der se aaya parcl, delivery late thi. Want to return it.",Late Delivery,train
+i ordered a green kurta but received a red one. very disappointed.,Wrong Product,train
+నేను నల్ల షూస్ ఆర్డర్ చేశాను కానీ తెల్ల సాండల్స్ వచ్చాయి. Very disappointed.,Wrong Product,train
+"Size chart was wrong, the sneakers does not fit properly. Very disappoined.",Sizing,train
+"Naaku jacket damage ayyi vacchindi, broken undi.",Damaged Item,train
+"Size galat hai, dress fitting mein nahi aaya. Please refund.",Sizing,train
+"Wrong item delivered, I asked for a water bottle and got a different product. Not happy.",Wrong Product,train
+Courier delayed the parcel by 3 days with no update. Want to return it.,Late Delivery,train
+"Delivered way past the expected date, no longer needed the dress.",Late Delivery,train
+Promised two day delivery but it took 5 days. Not happy.,Late Delivery,train
+"Naaku wrong item vacchindi, nenu order chesindi kaadu. Want to return it.",Wrong Product,train
+"Item is faulty, the t-shirt does not turn on at all.",Damaged Item,train
+"నాకు వచ్చిన వస్తువు విరిగిోయి ఉంది, పాడైపోయింది. Please refund.",Damaged Item,train
+"dress ka size chhota nikla, return karna hai. Please refund.",Sizing,train
+"Mera order abhi tak nahi aaya, delivery bahut late hui. Not happy.",Late Delivery,train
+"The screen of the laptop sleeve is cracked, very poor packing. Please refund.",Damaged Item,train
+There is a tear and a big scratch on the headphones. Please refund.,Damaged Item,train
+The mixer grinder arrived cracked and the box was damaged. Please help.,Damaged Item,train
+Courier delayed the parcel by 12 days with no updte. Not happy.,Late Delivery,train
+The jeans in the box is a different model than the one on the order.,Wrong Product,train
+"డెలివరీ చాలా ఆలస్యంగా వచ్చంది, చెప్పిన తేదీకి రాలేదు.",Late Delivery,train
+"Seller shipped an incorrect item, this is not the mixer grinder I bought. Not happy.",Wrong Product,train
+"delivery was very late, i waited 4 days extra. not appy.",Late Delivery,train
+"dress ka size chhota nikla, return karna hai. very disappointed.",Sizing,train
+"The sneakers runs small, sleeves and waist are too tight. Thanks.",Sizing,train
+the t-shirt is too loose and large for me. want to return it.,Sizing,train
+Maine black shoes order kiya tha lekin galat prodct aaya. Thanks.,Wrong Product,train
+"Please let me exchange for a larger size, the dress is tight. Thanks.",Sizing,train
+"The package had the wrong size variant and wrong item, not my dress. Please refund.",Wrong Product,train
+"Mera order abhi tak nhi aaya, delivery bahut late hui. Thanks.",Late Delivery,train
+"they sent me the wrong watch, not what i ordered. please refund.",Wrong Product,train
+"Received a broken water bottle, it wa damaged in transit.",Damaged Item,train
+I ordered white shirt but got the wrong colour and design. Want to return it.,Wrong Product,train
+"Order mismatch, I got a bag instead of a sneakrs. Want to return it.",Wrong Product,train
+"My order is still not delivered, it is 10 days overdue. Not happy.",Late Delivery,train
+"My order is still not delivered, it is 9 days overdue. Thanks.",Late Delivery,train
+"Shipping took far too long, the jacket reached after the festival. Please refund.",Late Delivery,train
+"Mera t-shirt toota hua aaya, packing kharab thi. Want to return it.",Damaged Item,train
+"Delivery mein bahut der ho gayi, samay par nahi mila. Not happy.",Late Delivery,train
+"मैंने काली शर्ट मंगाई थी लेकिन सफेद आई, गलत सामान मिला। Want to return it.",Wrong Product,train
+"naa t-shirt size chala pedda undi, fit avvaledu. please help.",Sizing,train
+"Wrong item delivered, I asked for a shoes and got a different product. Thanks.",Wrong Product,train
+"naa shirt size chala pedda undi, fit avvaledu. not happy.",Sizing,train
+"the mixer grinder came too late for the event, delivery was slow. please refund.",Late Delivery,train
+Maine blue sneakers order kiya tha lekin galat product aaya.,Wrong Product,train
+"Mera order abhi tak nahi aaya,delivery bahut late hui. Not happy.",Late Delivery,train
+"Size chart was wrong, the shirt does not fit properly. Please refund.",Sizing,train
+"Naa dress size chala pedda undi, fit avvaledu. Not happy.",Sizing,train
+"Shipping took far too long, the jeans reached after the festival.",Late Delivery,train
+"naa jeans size chala pedda undi, fit avvaledu. want to return it.",Sizing,train
+"Stitching came apart on the mixer grinder, it looks defective.",Damaged Item,train
+"Received someone else's order, this is not my mixer grinder.",Wrong Product,train
+"fit is terrible, the shoes is baggy around the chest. thanks.",Sizing,train
+"Order kuch aur tha, kuch aur bhej diya. Thanks.",Wrong Product,train
+"5 din der se aaya parcel, delivery late thi. thanks.",Late Delivery,train
+"phone case damaged mila, bilkul kharab product hai. Thanks.",Damaged Item,train
+There is a tear and a big scratch on the jacket. Thanks.,Damaged Item,train
+"jacket ka size chhota nikla, return karna hai. Not happy.",Sizing,train
+"naaku phone case damage ayyi vacchindi, broken undi. not happy.",Damaged Item,train
+There is a tear and a big scratch o the dress. Not happy.,Damaged Item,train
+Promised two day delivery but it took 9 days. Please help.,Late Delivery,train
+"Mera jeans bahut tight hai, size fit nahi hua. Want to return it.",Sizing,train
+"Received a broken water bottle, it was damaged in transit.",Damaged Item,train
+"Tracking has not moved for 8 days, the delivery is delayed. Very disappointed.",Late Delivery,train
+"Mera watch toota hua aaya, packing kharab thi. Very disappointed.",Damaged Item,train
+"Mera kurta bahut tight hai, size fit nahi hua. Please refund.",Sizing,train
+"delivery mein bahut der ho gayi, samay par nahi mila. pleaserefund.",Late Delivery,train
+promised two day delivery but it took 11 days. wat to return it.,Late Delivery,train
+"the package had the wrong size variant and wrong item, not my sneakers. want to return it.",Wrong Product,train
+"Received a broken bag, it was damaged in transit. Please help.",Damaged Item,train
+"The shirt runs small, seeves and waist are too tight.",Sizing,train
+The package arrived 7 days after the promised date. Not happy.,Late Delivery,train
+There is a tear and a big scratch on the t-shirt. Thanks.,Damaged Item,train
+"Please let me exchange for a larger size, the kurta is tight.",Sizing,train
+डिब्बा टूटा हुआ था और सामान खराब निकला।,Damaged Item,train
+"The screen of the bag is cracked, very poor packing. Thanks.",Damaged Item,train
+"My order is still not delivered, it is 6 days overdue. Want to return it.",Late Delivery,train
+"Received smeone else's order, this is not my sneakers. Not happy.",Wrong Product,train
+"Size galat hai, t-shirt fitting mein nahi aaya.",Sizing,train
+"నా షర్ట్ చాలా బిగుతుగా ఉంది, సైజ్ సరిపోలేదు. Very disappointed.",Sizing,train
+"Naa ordr inka raledu, chala late ayyindi. Thanks.",Late Delivery,train
+"The jacket runs small, sleeves and waist are too tight. Want to return it.",Sizing,train
+"Galat item mila, mera mixer grinder nahi hai yeh.",Wrong Product,train
+"tracking has not moved for 12 days, the delivery is delayed. very disappointed.",Late Delivery,train
+"fit is terrible, the jeans is baggy around the chest. please help.",Sizing,train
+"ऑर्डर बहुत देर से पहुंचा, डिलीवरी लेट हो गई। Not happy.",Late Delivery,train
+"Product defective hai, jacket kaam nahi kar raha. Please refund.",Damaged Item,train
+"They sent me the wrong ixer grinder, not what I ordered. Want to return it.",Wrong Product,train
+"Please let me exchange for a larger size, the jacket is tight.",Sizing,train
+"sneakers ka size chhota nikla, return karna hai. Please refund.",Sizing,train
+"mera sneakers toota hua aaya, packing kharab thi. please refund.",Damaged Item,train
+"stitching came apart on the shoes, it looks defective.",Damaged Item,train
+"product defective hai, mixer grinder kaam nahi kar raha. please help.",Damaged Item,train
+"Received a broken shirt, it was damaged in transit.",Damaged Item,train
+Packaging was crushed and the phone case is broken.,Damaged Item,train
+Courier delayed the parcel by 11 days with no update. Not happy.,Late Delivery,train
+"Seller shipped an incorrect item, this is not the headphones I bought. Please help.",Wrong Product,train
+"Tracking has not moved for 6 dys, the delivery is delayed.",Late Delivery,train
+The kurta is defective and stoppe working after one day. Thanks.,Damaged Item,train
+"मेरी शर्ट बहुत तंग है, साइज़ ठीक नहीं है। not happy.",Sizing,train
+"Wrong item delivered, I asked for a phone case and got a different product. Very disappointed.",Wrong Product,train
+The shirt in the box is a different model than the one on the order.,Wrong Product,train
+"Size chart was wrong, th sneakers does not fit properly.",Sizing,train
+I ordered my usual size but the jacket is way too big.,Sizing,train
+shoes ka size chhota nikla return karna hai. Thanks.,Sizing,train
+"Size galat hai, t-shirt fitting mein nahi aaya. Thanks.",Sizing,train
+"order kuch aur tha, kuch aur bhej diya.",Wrong Product,train
+"The water bottle came with a dent and loose parts, clearly damaged.",Damaged Item,train
+"The t-shirt runs small, sleeves and waist are too tight. Want to return it.",Sizing,train
+"Please let me exchange for a larger size, the shoes is tight. Very disappointed.",Sizing,train
+The laptop sleeve was leaking and the seal was broken on arrival. Very disappointed.,Damaged Item,train
+"Naa shirt size chala pedda undi, fit avvaledu. Not happy.",Sizing,train
+"Received a broken dress, it was damaged in transit. Please help.",Damaged Item,train
+"Galat item mila, mera sneakers nahi hai yeh. Please help.",Wrong Product,train
+"Naaku wrong item vacchindi, nenu order chesindi kaadu. Please refund.",Wrong Product,train
+Courier delayed the parcel by 8 days with no update. Thanks.,Late Delivery,train
+"The headphones came with a dent and loose parts, clearly damaged. Very disappointed.",Damaged Item,train
+i ordeed a grey t-shirt but received a green one. please refund.,Wrong Product,train
+"The jeans came too late for the event, delivery was slow. Very disappointed.",Late Delivery,train
+"The bag came too late for the event, delivery was slow. Not happy.",Late Delivery,train
+"stitching came apart on the watch, it looks defective.",Damaged Item,train
+Maine white sneakers order kiya tha lekin galat product aaya. Very disappointed.,Wrong Product,train
+I ordered my usul size but the sneakers is way too big.,Sizing,train
+"mera watch toota hua aaya, packing kharab thi.",Damaged Item,train
+"4 din der se aaya parcel,delivery late thi.",Late Delivery,train
+"The kurta runs small, sleeves and waist are too tight.",Sizing,train
+The laptop sleeve was leaking and the seal was broen on arrival. Please help.,Damaged Item,train
+The packge arrived 8 days after the promised date. Thanks.,Late Delivery,train
+"Stitchig came apart on the phone case, it looks defective. Very disappointed.",Damaged Item,train
+completely different product arrived instead of the jeans. please help.,Wrong Product,train
+i ordered red t-shirt but got the wrong colour and design. please help.,Wrong Product,train
+"Size galat hai, jeans fitting mein nahi aaya.",Sizing,train
+"received someone else's order, this is not my watch.",Wrong Product,train
+The shirt in the box is a different model than the one on the order. Very disappointed.,Wrong Product,train
+I ordered a white sneakers but received a grey one.,Wrong Product,train
+"నా షర్ట్ చాలా బిగుతుగా ఉంది, సైజ్ సరిపోలేదు. Want to return it.",Sizing,train
+"Naa jacket size chala pedda undi, fit avvaledu. Please help.",Sizing,train
+"Mera dress bahut tight hai, size fitnahi hua.",Sizing,train
+Packaging was crushed and the headphones is broken. Want to return it.,Damaged Item,train
+"stitching came apart on the jacket, it looks defective. want to return it.",Damaged Item,train
+"Naaku wrong item vacchindi, nenu order chesindi kaadu.",Wrong Product,train
+The shirt is too tight and does not fit me. Want to return it.,Sizing,train
+It was supposed to arrive last week but came 7 days late. Want to return it.,Late Delivery,train
+"My order is still not delivered, it is 9 days overdue.",Late Delivery,train
+"The jeans came too late for the event, delivery was slow. Want to return it.",Late Delivery,train
+"డెలివరీ చాలా ఆలస్యంగా వచ్చింది, చెప్పిన తేదీకి రాలేదు. Please refund.",Late Delivery,train
+"Delivery was very late, I waited 9 days extra. Not happy.",Late Delivery,train
+"Seller shipped an incorrect item, this is not the jacket I bought. Want to return it.",Wrong Product,train
+I ordered my usual siz but the kurta is way too big.,Sizing,train
+Courier delayed the parcel by 11 days with no update. Very disappointed.,Late Delivery,train
+"6 din er se aaya parcel, delivery late thi. Very disappointed.",Late Delivery,train
+"Galat item mila, mera jeans nahi hai yeh. Want to return it.",Wrong Product,train
+The shoes in the box is a different model than the one on the order. Very disappointed.,Wrong Product,train
+"Received someone else's order, this is not my sneakers.",Wrong Product,train
+"Order mismatch, I got a shoes instead of a snekers. Please help.",Wrong Product,train
+"The kurta came too late for the event, delivery was slow. Please refund.",Late Delivery,train
+The headphones is defective and stopped working after one day. Thanks.,Damaged Item,train
+"The sneakers runs small, sleeves and waist are too tight. Want to return it.",Sizing,train
+"Size galat hai, soes fitting mein nahi aaya.",Sizing,train
+"Mera jeans bahut tight hai, size fit nahi hua.",Sizing,train
+I ordered grey shoes but got the wrong colour and design. Want to return it.,Wrong Product,train
+डिब्बा टूटा हुआ था और सामान खराब निकला। Please help.,Damaged Item,train
+"Naa order inka raledu, chala lae ayyindi.",Late Delivery,train
+The dress is a size smaller than the label says. Thanks.,Sizing,train
+"Stitching came apart on the sneakers, it looks defective.",Damaged Item,train
+"Naa kurta size chala pedda undi, fit avvaledu.",Sizing,train
+"item is faulty, the t-shirt does not turn on at all.",Damaged Item,train
+"నాకు వచ్చిన వస్తువు విరిగిపోయి ఉంది, పాడైపోయింది. Want to return it.",Damaged Item,train
+"The jeans is much too small, I need a bigger size.",Sizing,train
+The jeans was leaking and the seal was broken on arrival.,Damaged Item,train
+Completely different product arrived instead of the laptop sleeve. Very disappointed.,Wrong Product,train
+"naa jeans size chala pedda undi, fit avvaledu. very disappointed.",Sizing,train
+"Mera jacket bahut tight hai, size fit nahi hua.",Sizing,train
+"Delivered way past the expected date, no longer neede the bag. Please help.",Late Delivery,train
+"Mera sneakers bahut tight hai, size fit nahi hua.",Sizing,train
+"Too short in length, the shoes does not fit my height. Not happy.",Sizing,train
+"Order mismatch, I got a phone case instead of a kurta. Very disappointed.",Wrong Product,train
+"यह जूते बहुत बड़े हैं, फिट नहीं हो रहे। Please help.",Sizing,train
+"Yeh sneakers bahut bada hai, mujhe chhota size chahiye. Not happy.",Sizing,train
+"డెలివరీ చాలా ఆలస్యంగా వచ్చింది, చెప్పిన తేదీకి రాలేదు. please help.",Late Delivery,train
+"They sent me the wrong watch, not what I ordered. Thanks.",Wrong Product,train
+There is a tear and a big scratch on the mixer grinder. Want to return it.,Damaged Item,train
+"पार्सल भी तक नहीं आया, बहुत देरी हुई।",Late Delivery,train
+"Delivery was very late, I waite 4 days extra. Not happy.",Late Delivery,train
+The package arrived 8 days after the promised date. Want to return it.,Late Delivery,train
+"Naaku shoes damage ayyi vacchindi, broken undi. Please refund.",Damaged Item,train
+The shoes is too tight and does not fit me. Thanks.,Sizing,train
+"Mera watch toota hua aaya, packing kharab thi. Not happy.",Damaged Item,train
+Promised two day delivery but it took 2 days. Thanks.,Late Delivery,train
+"watch damaged mila, bilkul kharab product hai. Want to return it.",Damaged Item,train
+"my order is still not delivered, it is 10 days overdue.",Late Delivery,train
+The water bottle arrived cracked and the box was damaged.,Damaged Item,train
+"गलत प्रोडक्ट डिलीवर हुआ, यह मेरा ऑर्डर नहीं है। please help.",Wrong Product,train
+The jeans in the box is a different model than the one on the order. Thanks.,Wrong Product,train
+"Galat item mila, mera headphones nahi hai yeh.",Wrong Product,train
+"मेरी शर्ट बहुत तंग है, साइज़ ठीक नहीं है। Please refund.",Sizing,train
+"wrong item delivered, i asked for a mixer grinder and got a different product. thanks.",Wrong Product,train
+The t-shirt is too loose and large for me. Thanks.,Sizing,train
+"Naaku mixergrinder damage ayyi vacchindi, broken undi. Thanks.",Damaged Item,train
+"Naa shirt size chala pedda undi, fit avvaledu. Please refund.",Sizing,train
+"they sent me the wrong shoes, not what i ordered. want to return it.",Wrong Product,train
+"sneakers ka size chhota nikla, return karna hi. Please refund.",Sizing,train
+"Received someone else's order, this is not my dress. Very disappointed.",Wrong Product,train
+Maine green dress order kiya tha lekin galat product aaya. Very disappointed.,Wrong Product,train
+"నాకు వచ్చిన వస్తువు విరిగిపోయి ఉంది, పాడైపోయింది. Please help.",Damaged Item,train
+"My order is still not delivered, it is 1 days overdue. Thanks.",Late Delivery,train
+"Mera dress bahut tight hai, size fit nahi hua. Please refund.",Sizing,train
+"The jeans runs small, sleeves and waist are too tight. Not happy.",Sizing,train
+I ordered my usual size but the jeans is way too big. Very disappointed.,Sizing,train
+"Fit is terrible, the shoes is baggy around the chest.",Sizing,train
+"Naa t-shirt size chala pedda undi, fit avvaledu. Thanks.",Sizing,train
+The kurta was leaking and the seal was broken on arrival.,Damaged Item,train
+"Size galat hai, dress fitting mein nahi aaya. Want to return it.",Sizing,train
+"The jacket came too late for the event,delivery was slow. Not happy.",Late Delivery,train
+promised two day delivery but it took 12 days.,Late Delivery,train
+"Fit is terrible, the t-shirt is baggy around the chest. Thanks.",Sizing,train
+"Please let me exchange for a larger size, the shoes is tight. Tanks.",Sizing,train
+There is a tear and a bg scratch on the t-shirt.,Damaged Item,train
+"Stitching came apart on the kurta, it looks defective. Please refund.",Damaged Item,train
+"Fit is terrible, the shoes is baggy around the chest. Thanks.",Sizing,train
+The sneakers is too tight and does not fit me. Please help.,Sizing,train
+"7 din der se aaya parcel, delivery late thi. Thanks.",Late Delivery,train
+"delivery was very late, i waited 11 days extra.",Late Delivery,train
+"the phone case came with a dent and loose parts, clearly damaged.",Damaged Item,train
+Promised two day delivery but it took 7 days. Plese help.,Late Delivery,train
+"Product defective hai, sneakers kaam nahi kar raha.",Damaged Item,train
+"Too short in length, the t-shirt does not fit my height. Want to return it.",Sizing,train
+"Mera shoes bahut tight hai, size fit nahi hua.",Sizing,train
+I ordered my usual size but the jeans is way too big.,Sizing,train
+Courier delayed the parcel by 3 days with no update.,Late Delivery,train
+The watch is defective and stopped working after one ay.,Damaged Item,train
+నేను నల్ల షూస్ ఆర్డర్ చేశాను కానీ తెల్ల సాండల్స్ వచ్చాయి. want to return it.,Wrong Product,train
+The dress is too tght and does not fit me. Not happy.,Sizing,train
+"My order is still not delivered, it is 2 days overdue. Please help.",Late Delivery,train
+"Received a broken jeans, it was damaged in transit. Please help.",Damaged Item,train
+"Galat item mila, mera jacket nahi hai yeh. Not happy.",Wrong Product,train
+The jeans is too loose and large for me. Please refund.,Sizing,train
+"Mera kurta bahut tight hai, size fit nahi hua.",Sizing,train
+The jacket is a size smaller than the label says. Please refund.,Sizing,train
+"The jeans came too late for the event, delivery was slow.",Late Delivery,train
+Maie red jacket order kiya tha lekin galat product aaya. Please help.,Wrong Product,train
+"shirt damaged mila, bilkul kharab product hai. Please refund.",Damaged Item,train
+"The sneakers came too late for the event, delivery was slow. Want to return it.",Late Delivery,train
+"Shipping took far too long, the jacket reached after the festival. Very disappointed.",Late Delivery,train
+"the mixer grinder came too late for the event, delivery was slow. thanks.",Late Delivery,train
+The kurta is defective and stopped working after one day. Please help.,Damaged Item,train
+"The dress came with a dent and loose parts, clearly damaged. Not happy.",Damaged Item,train
+"The shirt is much too small, I need a bigger size.",Sizing,train
+"Size galat hai, kurta fitting mein nahi aaya. Please refund.",Sizing,train
+"Delivered way past the expected date, no longer needed the jeans.",Late Delivery,train
+"Mera shirt bahut tight hai, size fit nahi hua. Very disappointed.",Sizing,train
+"Order mismatch, I got a mixer grinder instead of a shirt. Very disappointed.",Wrong Product,train
+The t-shrt is too tight and does not fit me. Thanks.,Sizing,train
+"Naa order inka raledu, chala late ayyindi.",Late Delivery,train
+"Naau shoes damage ayyi vacchindi, broken undi.",Damaged Item,train
+"The shirt runs small, sleeves and waist are too tight.",Sizing,train
+I ordered a red sneakers but received a grey one. Very disappointed.,Wrong Product,train
+"My order is still not delivered,it is 3 days overdue.",Late Delivery,train
+"too short in length, the kurta does not fit my height. please refund.",Sizing,train
+The jacket is too tight and does not fit me.,Sizing,train
+Maine red kurta order kiya tha lekin galat product aaya.,Wrong Product,train
+"shipping took far too long, the bag reached after the festival.",Late Delivery,train
+"Naa jeans size chala pedda undi, fit avvaledu. Please help.",Sizing,train
+"నాకు వచ్చిన వస్తువు విరిగిపోయి ఉంది, పాడైపోయింది. Please refund.",Damaged Item,train
+"Shipping took far too long, the watch reahed after the festival. Please help.",Late Delivery,train
+"The phone case came too late for the event, delivery was slow. Please refund.",Late Delivery,train
+"मेरी शर्ट बहुत तंग है, साइज़ ठी नहीं है।",Sizing,train
+The shoes in the box is a different model than the one on the order.,Wrong Product,train
+"received someone else's order, this is not my bag. very disappointed.",Wrong Product,train
+The jeans in the box is a different model than the one on the order. Want to return it.,Wrong Product,train
+"Order mismatch, I got a mixer grinder instead of a dress.",Wrong Product,train
+The drss is too tight and does not fit me. Please help.,Sizing,train
+"received someone else's order, this is not my headphones.",Wrong Product,train
+Packaging was crushed and the t-shirt is broken. Thanks.,Damaged Item,train
+"Naa order inka raledu, chala late ayyindi. Not happy.",Late Delivery,train
+Maine white kurta order kiya tha lekin galat product aaya. Please help.,Wrong Product,train
+"The screen of the headphones is cracked, very poor packing. Want to return it.",Damaged Item,train
+"Tracking has not moved for 3 days, the delivery is delayed. Very disappointed.",Late Delivery,train
+నేను నల్ల షూస్ ఆర్డర్ చేశాను కానీ తెల్ల సాండల్స్ వచ్చాయి. Thanks.,Wrong Product,train
+"డెలివరీ చాలా లస్యంగా వచ్చింది, చెప్పిన తేదీకి రాలేదు.",Late Delivery,train
+i ordered blue jeans but got the wrong colour and design.,Wrong Product,train
+"Yeh t-shirt bahut baa hai, mujhe chhota size chahiye. Not happy.",Sizing,train
+The package arrived 12 days after the promised date.,Late Delivery,train
+"Received someone else's order, this is not my shirt. Thanks.",Wrong Product,train
+The sneakers in the box is a different model than the one on the order. Thanks.,Wrong Product,train
+"t-shirt ka size chhota nikla, return karna hai. Not happy.",Sizing,train
+The kurta is defective and stopped working after one day.,Damaged Item,train
+"The package had the wrong size variant and wrong item, not my watch.",Wrong Product,train
+The jacket arrived cracked and the box was damaged. Very disappointed.,Damaged Item,train
+"Too short in length, the dress does not fit my height. Want to return it.",Sizing,train
+"నాకు వచ్చిన వస్తువు విరిగిపోయి ఉంది, పాడైపోయింది. Thanks.",Damaged Item,train
+"मैंने काली शर्ट मंगाई थी लेकिन सफेद आई, गलत साान मिला। Want to return it.",Wrong Product,train
+The shoes is too tight and does not fit me.,Sizing,train
+"kurta ka size chhota nikla, return karna hai. Very disappointed.",Sizing,train
+"The package had the wrong size variant and wrong item, not my t-shirt. Thanks.",Wrong Product,train
+"Yeh jeans bahut bada hai, mujhe chhota sizechahiye. Not happy.",Sizing,train
+The phone case in the box is a different model than the one on the order.,Wrong Product,train
+I ordered red sneakers but got the wrong colour and design. Very disappointed.,Wrong Product,train
+"My order is still not delivered, it is 12 days overdue. Want to return it.",Late Delivery,train
+Maine grey shoes order kiya tha lekin galat product aaya. Thanks.,Wrong Product,train
+"पार्सल अभी तक नहीं आया, बहुत देरी हुई। Not happy.",Late Delivery,train
+Maine green shoes order kiya tha lekin galat product aaya. Please help.,Wrong Product,train
+"यह जूते बहुत बड़े हैं, फिट नहीं हो रहे। plase help.",Sizing,train
+"The jeans is much too small, I need a bigger size. Please help.",Sizing,train
+"Product defective hai, bag kaam nahi kar raha.",Damaged Item,train
+"shoes ka size chhota nikla, return karna hai. Please refund.",Sizing,train
+"Mera sneakers toota hua aaya, packing kharab thi. Please help.",Damaged Item,train
+I ordered my usual size but the kurta is way too big. Want to return it.,Sizing,train
+"The kurta came with a dent and loose parts, clearly damaged. Very disappointed.",Damaged Item,train
+"Mera jacket toota hua aaya, packing kharab thi. Please help.",Damaged Item,train
+Promised two day delivery but it took 8 days. Thanks.,Late Delivery,train
+I ordered a green t-shirt but received a black one.,Wrong Product,train
+The shirt is too loose and large for me. Please help.,Sizing,train
+"Seller shipped an incorrect item, this is not the sneakers I bought.",Wrong Product,train
+it was supposed to arrive last week but came 4 days late. please refund.,Late Delivery,train
+"they sent me the wrong mixer grinder, not what i ordered.",Wrong Product,train
+"प्रोडक्ट टूटा हुआ आया, बिल्कुल खराब है। Thanks.",Damaged Item,train
+"Stitching came apart on the laptop sleeve, it looks defective. Not happy.",Damaged Item,train
+"The watch came with a dent and loose parts, clearly damaged.",Damaged Item,train
+"ऑर्डर बहुत देर से पहुंचा, डिलीवरी लेट हो गई। Thanks.",Late Delivery,train
+"The screen of the jacketis cracked, very poor packing. Please refund.",Damaged Item,train
+"product defective hai, dress kaam nahi kar raha. want to return it.",Damaged Item,train
+"Mera dress toota hua aaya, packing kharab thi. Please help.",Damaged Item,train
+"Received someone else's order, this is not my shirt. Please refund.",Wrong Product,train
+"Naaku shoes damage ayyi vacchindi, broken undi. Want to return it.",Damaged Item,train
+Completely different product arrived instead of the t-shirt. Please help.,Wrong Product,train
+i ordered a white kurta but received a black one. thanks.,Wrong Product,train
+"They sent me the wrong bag, not what I ordered. Not happy.",Wrong Product,train
+completely different product arrived instead of the phone cas. thanks.,Wrong Product,train
+"Size galat hai, sneakers fitting mein nahi aaya. Please help.",Sizing,train
+"Naaku water bottle damage ayyi vacchindi, broken undi. Want to return it.",Damaged Item,train
+"My order is still not delivered, it is 8 days overdue. Please refund.",Late Delivery,train
+I ordered my usual ize but the shoes is way too big. Not happy.,Sizing,train
+"naaku mixer grinder damage ayyi vacchindi, broken undi. want to return it.",Damaged Item,train
+डिब्बा टूटा हुआ था और सामान खराब निकला। Please refund.,Damaged Item,train
+"The shirt came with a dent and loose parts, clearly damaged. Very disappointed.",Damaged Item,train
+"Seller shipped an incorrect item, this is not the watch I bought.",Wrong Product,train
+The mixer grinder was leaking and the seal was broken on arrival.,Damaged Item,train
+"Shipping took far too long, the t-shirt reached after the festival. Very disappointed.",Late Delivery,train
+"Seller shipped an incorrect item, this is not the kurta I bought. Not happy.",Wrong Product,train
+"Delivery was very lae, I waited 8 days extra.",Late Delivery,train
+"गलत प्रोडक्ट डिलीवर हुआ, यह मेर ऑर्डर नहीं है। Please refund.",Wrong Product,train
+"Delivered way past the expected date, no longer needed the shoes. Want to return it.",Late Delivery,train
+Maine black dress order kiya tha lekin galat product aaya.,Wrong Product,train
+"The kurta came too late for the event, delivery was slow. Very disappointed.",Late Delivery,train
+It was supposed to arrive last week but came 4 days late.Please help.,Late Delivery,train
+I ordered a blue sneakers but received a green one. Not happy.,Wrong Product,train
+"Naaku sneakers damage ayyi vacchindi, broken undi.",Damaged Item,train
+"Too short in length, the kurta does not fit my height. Please refund.",Sizing,train
+"The package had the wrong size variant and wrong item, not my water bottle. Very disappointed.",Wrong Product,train
+"Item is faulty, the sneakers does not turn on at all. Very disappointed.",Damaged Item,train
+"The package had the wrong size variant and wrong item, not my t-shirt.",Wrong Product,train
+"stitching came apart on the watch, it looks defective. please refund.",Damaged Item,train
+"Naa order inka raledu, chala late ayyindi. Very disappointed.",Late Delivery,train
+"The jacket is much too small, I need a bigger size. Please refund.",Sizing,train
+"The kurta is much too small, I need a bigger size. Want to return it.",Sizing,train
+"गलत प्रोड्ट डिलीवर हुआ, यह मेरा ऑर्डर नहीं है।",Wrong Product,train
+"Stitching came apart on thewatch, it looks defective. Want to return it.",Damaged Item,train
+The package arrived 2 daysafter the promised date.,Late Delivery,train
+"received a broken water bottle, it was damaged in transit.",Damaged Item,train
+"Naaku wrong item vacchindi, nenu order chesindi kaadu. Very disappointed.",Wrong Product,train
+"shoes damaged mila, bilkul kharab product hai. want to return it.",Damaged Item,train
+"The mixer grinder came too late for the event, delivery was slow. Want to return it.",Late Delivery,train
+"Mera jacket bahut tight hai, size fit nahi hua. Please help.",Sizing,train
+"The dress is much too small, I need a bigger size. Not happy.",Sizing,train
+"Received someone else's order, this is not my headphones.",Wrong Product,train
+"प्रोडक्ट टूटा हुआ आया, बल्कुल खराब है।",Damaged Item,train
+the t-shirt arrived cracked and the box was damaged.,Damaged Item,train
+"Tracking has not moved for 10 days, the delivery is delayed. Thanks.",Late Delivery,train
+"यह जूते बहुत बड़े हैं, फिट नीं हो रहे।",Sizing,train
+The laptop sleeve in the box is a different model than the one on the order. Want to return it.,Wrong Product,train
+"Wrong item delivered, I asked for a water bottle and got a different product. Please refund.",Wrong Product,train
+"Delivery mein bahut der ho gayi, samay par nahi mila. Very disappointed.",Late Delivery,train
+There is a tear and a big scratch on the shoes. Very disappointed.,Damaged Item,train
+"please let me exchange for a larger size, the kurta is tight. very disappointed.",Sizing,train
+I ordered a green t-shirt but received a grey one. Very disappointed.,Wrong Product,train
+"Yeh t-shirt bahut bada hai, mujhe chhota size chahiye. Please refund.",Sizing,train
+"Ite is faulty, the watch does not turn on at all. Please help.",Damaged Item,train
+"Mera jeans bahut tght hai, size fit nahi hua.",Sizing,train
+"My order is still not delivered, it is 8 days overdue. Very disappointed.",Late Delivery,train
+I ordered red shirt but got th wrong colour and design. Not happy.,Wrong Product,train
+The shoes was leaking and the seal was broken on arrival. Very disappointed.,Damaged Item,train
+"Naaku wrong item vacchindi, nenu order chesindi kaadu. Pleasehelp.",Wrong Product,train
+"My order is still not delivered, it is 10 days overdue. Please refund.",Late Delivery,train
+"Order kuch aur tha, kuch aur bhej diya. Please refund.",Wrong Product,train
+"Received someone else's order, this is not my mixer grinder. Want to return it.",Wrong Product,train
+"7 din der se aaya parcel, delivery late thi. please refund.",Late Delivery,train
+"My order is still not delivered, it is 11 days overdue. Not happy.",Late Delivery,train
+"Size chart was wrong, the sneakers does not fit properly. Not happy.",Sizing,train
+"Fit is terrible, the dress is baggy around the chest. Thanks.",Sizing,train
+i ordered black dress but got the wrong colour and design. want to return it.,Wrong Product,train
+"jacket ka size chhota nikla, return karna hai. Please refund.",Sizing,train
+"Wrong item delivered, I asked for a shoes and got a different product. Want to return it.",Wrong Product,train
+"गलत प्रोडक्ट डिलीवर हुआ, यह मेरा ऑर्डर नहीं है। Not happy.",Wrong Product,train
+"Shipping took far too long, the bag reached after the festival. Please refund.",Late Delivery,train
+Packaging was crushed and the kurta is broken. Please help.,Damaged Item,train
+"kurta ka size chhoa nikla, return karna hai.",Sizing,train
+"The package had te wrong size variant and wrong item, not my jeans. Not happy.",Wrong Product,train
+"Naaku wrong item vacchindi, nenu order chesindi kaadu. Not happy.",Wrong Product,train
+Maine grey jacket order kiya tha lekin galat product aaya. Thanks.,Wrong Product,train
+"My order is still not delivered, it is 3 days overdue. Thanks.",Late Delivery,train
+The phone case arrived cracked and the box was damaged.,Damaged Item,train
+"Yeh shirt bahut bada hai, mujhe chhota size chahiye. Very disappointed.",Sizing,train
+"Naaku headphnes damage ayyi vacchindi, broken undi.",Damaged Item,train
+Maine grey jacket order kiya tha lekin galat product aaya. Please help.,Wrong Product,train
+"They sent me the wrong dress, not what I ordered.",Wrong Product,train
+"Received a broken phone case, it was damaged in transit. Please help.",Damaged Item,train
+डिब्बा टूटा हुआ था और सामान खराब निकला। thanks.,Damaged Item,train
+"received a broken t-shirt, it was damaged in transit. not happy.",Damaged Item,train
+"Size chart was wrong, the sneakers does not fit properly.",Sizing,train
+"received a broken dress, it was damaged in transit. not happy.",Damaged Item,train
+It was supposed to arrive last week but came 10 days late. Not happy.,Late Delivery,train
+"Delivery was very late, I waited 3 days extra. Please refund.",Late Delivery,train
+"the package had the wrong size variant and wrong item, not my shoes.",Wrong Product,train
+"Order kuch aur tha, kuch aur bhej diya. Please help.",Wrong Product,train
+"Seller shipped an incorrect item, this is not the watch I bought. Thanks.",Wrong Product,train
+"The sneakers came too late for the event, delivery was slow. Thanks.",Late Delivery,train
+"The screen of the jeans is cracked, very poor packing. Very disappointed.",Damaged Item,train
+"the package had the wrong size variant and wrong item, not my shirt. want to return it.",Wrong Product,train
+The dress in the box is a different model than the one on the order. Please help.,Wrong Product,train
+"Please let me exchange for a larger size, the jeans is tight. Please refund.",Sizing,train
+"Delivery mein bahut der ho gayi, samay par nahi mila. Please refund.",Late Delivery,train
+"Stitching came apart n the mixer grinder, it looks defective. Very disappointed.",Damaged Item,train
+"Galat item mila, mera bag nahi hai yeh. Please help.",Wrong Product,train
+"Received someone else's order, this is not my watch. Want to return it.",Wrong Product,train
+"Received a broken jacket, it was damaged in transit. Very disappointed.",Damaged Item,train
+"Product defective hai, kurta kaam nahi kar raha. Want to return it.",Damaged Item,train
+"गलत प्रोडक्ट डिलीवर हुआ, यह मेरा ऑर्डर नहीं है। thanks.",Wrong Product,train
+I ordered grey jeans but got the wrong colour anddesign.,Wrong Product,train
+"Tracking has not moved for 6 days, the delivery is delayed.",Late Delivery,train
+నేను నల్ల షూస్ ఆర్డర్ చేశాను కానీ తెల్ల సాండల్స్ వచ్చాయి. Want to return it.,Wrong Product,train
+"Item is faulty, the bag does not turn on at all. Thanks.",Damaged Item,train
+"11 din der se aaya parcel, delivery late thi. Please help.",Late Delivery,train
+the water bottle was leaking and the seal was broken on arrival. very disappointed.,Damaged Item,train
+The laptop sleeve arrived cracked and the box was damaged.,Damaged Item,train
+"Received a broken watch, it was damaged in transit.",Damaged Item,train
+"The jeans is much too small, I need a bigger size. Thanks.",Sizing,train
+"sneakers ka size chhota nila, return karna hai. Very disappointed.",Sizing,train
+"Naa sneakers size chala pedda undi, fit avvaledu. Thanks.",Sizing,train
+"డెలివరీ చాలా ఆలస్యంగా వచ్చింది, చెప్పిన తేదీకి రాలేదు. Very disappointed.",Late Delivery,train
+"The jacket is much too small, I need a bigger size. Very disappointed.",Sizing,train
+"Naa t-shirt size chala pedda undi, fit avvaledu. Please refund.",Sizing,train
+I ordered my usual size but the kurta is way too big. Please refund.,Sizing,train
+"Order mismatch, I got a jacket instead of a sneakers. Please help.",Wrong Product,train
+The package arrived 9 day after the promised date.,Late Delivery,train
+నేను నల్ల షూస్ ఆర్డర్ చేశాను కానీ తెల్ల సాండల్స్ వచ్చాయి. Not happy.,Wrong Product,train
+I ordered a white kurta but received a grey one.,Wrong Product,train
+The shoes arrived cracked and the box was damaged. Please help.,Damaged Item,train
+I ordered my usual size but the dress is way too big. Want to return it.,Sizing,train
+"Wrong item delivered, I asked for a t-shirt and got a different product.",Wrong Product,train
+The sneakers is defective and stopped working after one day.Want to return it.,Damaged Item,train
+"The package had the wrong size variant and wrong item, not my eadphones. Very disappointed.",Wrong Product,train
+"The bag came too late for the event, delivery was slow. Please help.",Late Delivery,train
+The shirt is a size smaller than the label says. Thanks.,Sizing,train
+the shoes is too loose and large for me. please refund.,Sizing,train
+"Delivery was very late, I waited 10 days extra. Please refund.",Late Delivery,train
+There is a tear and a big scratch on the watch.,Damaged Item,train
+"డెలవరీ చాలా ఆలస్యంగా వచ్చింది, చెప్పిన తేదీకి రాలేదు. Please refund.",Late Delivery,train
+"Received someone else's order, this is not my watch.",Wrong Product,train
+"Naaku shoes damageayyi vacchindi, broken undi.",Damaged Item,train
+"naa order inka raledu, chala late ayyindi. not happy.",Late Delivery,train
+"Received a broken shirt, it was damaged in transit. Please refund.",Damaged Item,train
+"Size chart was wrong, the jeans does not fit properly. Want to return it.",Sizing,train
+"The screen of the sneakers is cracked, very poor packing. Not happy.",Damaged Item,train
+"Too short in length, the sneakers does not fit my height.",Sizing,train
+There is a tear and a big scratch on the mixer grinder.,Damaged Item,train
+The jeans arrived cracked and the box as damaged. Thanks.,Damaged Item,train
+"shipping took far too long, the mixer grinder reached after the festival. very disappointed.",Late Delivery,train
+"డెలివరీ చాలా ఆలస్యంగా వచ్చింది, చెప్పిన తేదీకి ాలేదు. Please help.",Late Delivery,train
+"The shirt came with a dent and loose parts, clearly damaged. Please help.",Damaged Item,train
+"yeh sneakers bahut bada hai, mujhe chhota size chahiye. very disappointed.",Sizing,train
+I ordered green kurta but got the wrong colour and design.,Wrong Product,train
+"stitching came apart on the jeans, it looks defective. please refund.",Damaged Item,train
+Promised two day delivery but it took 3 days. Thanks.,Late Delivery,train
+"Product defective hai, sneakers kaam nahi kar raha. Not happy.",Damaged Item,train
+The jeans is a size smaller than the label says. Want to return it.,Sizing,train
+"Size galat hi, jeans fitting mein nahi aaya.",Sizing,train
+"tracking has not move for 9 days, the delivery is delayed. very disappointed.",Late Delivery,train
+There is a tear and a big scratch on the water bottle. Thanks.,Damaged Item,train
+packaging was crushed and the headphones is broken.,Damaged Item,train
+"delivery was very late, i waited 12 days extra. very disappointed.",Late Delivery,train
+i ordered my sual size but the t-shirt is way too big. thanks.,Sizing,train
+Packaging was crushed and the sneakers is broken. Please refund.,Damaged Item,train
+courier delayed the parcel by 8 days with no update.,Late Delivery,train
+"Delivery mein bahut der ho gayi, samay par nahi mila.",Late Delivery,train
+There is a tear and a big scratch on the jacket. Very disappointed.,Damaged Item,train
+"Fit is terrible, the t-shirt is baggy around the chest. Want to return it.",Sizing,train
+"Wrong item delivered, I asked for a shirt and got  different product. Want to return it.",Wrong Product,train
+गलत प्रोडक्ट डिलीवर हुआ यह मेरा ऑर्डर नहीं है। Not happy.,Wrong Product,train
+"यह जूते बहुत बड़े हैं, फिट नहीं हो रहे। Want to return it.",Sizing,train
+"Yeh jeans bahut bada hai, mujhe chhota size chahiye.",Sizing,train
+The dress is too tight and does not fit me. Please elp.,Sizing,train
+I ordered a green dress but received a black one.,Wrong Product,train
+i ordered a whitejeans but received a blue one. want to return it.,Wrong Product,train
+Courier delayed the parcel by 10 days with no update. Thanks.,Late Delivery,train
+"Naaku jeans damage ayyi vacchindi, broken undi. Not happy.",Damaged Item,train
+"The shirt came too late for the event, delivery was slow. Please help.",Late Delivery,train
+"Delivery was very late, I waited 2 days extra. Please refund.",Late Delivery,train
+"The screen of the kurta is cracked, very poor packing. Thanks.",Damaged Item,train
+"headphones damaged mila, bilkul kharab product hai.",Damaged Item,train
+"Yeh jeans bahut bada hai, mujhe chhota size chahiye. Not happy.",Sizing,train
+"laptop leeve damaged mila, bilkul kharab product hai. Please help.",Damaged Item,train
+Courier delayed the parcel by 10 days with no update. Very disappointed.,Late Delivery,train
+The sneakers is too loose and large for me. Not happy.,Sizing,train
+"Fit is terrible, the kurta is baggy around the chest.",Sizing,train
+"Tracking has not moved for 5 days, the delivery is delayed. Please refund.",Late Delivery,train
+I ordered white sneakers but got the wrong colour and design. Want to return it.,Wrong Product,train
+The shoes arrived cracked and the box was damaged.,Damaged Item,train
+I ordered a white t-shirt but received ablue one.,Wrong Product,train
+Maine white jeans order kiya tha lekin galat product aaya. Very disappointed.,Wrong Product,train
+"The shirt came with a dent and loose parts, clearly damaged. Want to return it.",Damaged Item,train
+"my order is still not delivered, it is 10 days overdue. not happy.",Late Delivery,train
+the shirt is defctive and stopped working after one day. please refund.,Damaged Item,train
+"Seller shipped an incorrect item, this is not the jeans I bought. Please refund.",Wrong Product,train
+"Order mismatch, I got a headphones instead of a sneakers. Please refund.",Wrong Product,train
+"Galat item mila, mera mixer grinder nahi hai yeh. Very disappointed.",Wrong Product,train
+"The phone case came too late for the event, delivery was slow. Thanks.",Late Delivery,train
+"Mera water bottle toota hua aaya, packing kharab thi.",Damaged Item,train
+"यह जूते बहुत बड़े हैं,फिट नहीं हो रहे।",Sizing,train
+"Too short in length, the dress does not fit my height. Please help.",Sizing,train
+"The package had the wrong size variant and wrong item, not my sneakers. Please refund.",Wrong Product,train
+"The package had the wrong size variant and wrong item, not my dress. Thanks.",Wrong Product,train
+"shipping took far too long, the jeans reached after the festival. please help.",Late Delivery,train
+"मेरी शर्ट बहुत तंग ै, साइज़ ठीक नहीं है। please help.",Sizing,train
+The t-shirt is a size smaller than the label says. Please help.,Sizing,train
+"Too short in length, the jacket does not fit my height. Thanks.",Sizing,train
+the jacket is a size smaller than the label says. want to return it.,Sizing,train
+Packaging was crushed and the jacket isbroken. Please help.,Damaged Item,train
+"गलत प्रोडक्ट डिलीवर हुआ, यह मेरा ऑर्डर नहीं है।",Wrong Product,train
+"Shipping took far too long, the laptop sleeve reached afer the festival. Very disappointed.",Late Delivery,train
+"Wrong item delivered, I asked for a mixer grinder and got a different product. Want to return it.",Wrong Product,train
+"6 din der se aaya parce, delivery late thi. Not happy.",Late Delivery,train
+"The sneakers is much too small, I eed a bigger size.",Sizing,train
+"They sent me the wrng kurta, not what I ordered. Thanks.",Wrong Product,train
+"मैंने काली शर्ट मंगाई थी लेकिन सफेद आई, गलत सामान मिला। Want toreturn it.",Wrong Product,train
+Maine blue dress order kiya tha lekin galat product aaya.,Wrong Product,train
+Promised two day delivery but it took 2 days.,Late Delivery,train
+"The package had the wrong size variant and wrong item, not my kurta. Thanks.",Wrong Product,train
+The jacket was leaking and the seal was broken on arrival. Not happy.,Damaged Item,train
+"Delivery was very late, I waited 7 days exta. Please refund.",Late Delivery,train
+"Naaku sneakers damage ayyi vacchindi, broken undi. Please help.",Damaged Item,train
+"Too short in length, the kurta does not fit my height. Thanks.",Sizing,train
+"Received someone else's order, this is not my watch. Not happy.",Wrong Product,train
+"Shipping took far too long, the headphones reached after the festival. Want to return it.",Late Delivery,train
+"ऑर्डर बहुत देर से पहुंचा, डिलीवरी लेट हो गई। Please refund.",Late Delivery,train
+"Stitching came apart on the phone case, it looks defective. Thanks.",Damaged Item,train
+The headphones is defective and stopped working after one day. Very disappointed.,Damaged Item,train
+"Received a broken headphones, it was damaged in transit. Thanks.",Damaged Item,train
+"the package had the wrong size variant and wrong item, not my kurta.",Wrong Product,train
+"Galat item mia, mera mixer grinder nahi hai yeh.",Wrong Product,train
+"Naa order inka raledu, chala late ayyindi. Want to return it.",Late Delivery,train
+"They sent me the wrong headphones, not what I ordered.",Wrong Product,train
+"Size galat hai, shirt fitting mein nahi aaya. Please help.",Sizing,train
+The shirt s defective and stopped working after one day. Please refund.,Damaged Item,train
+The sneakers in the box is a dfferent model than the one on the order. Please refund.,Wrong Product,train
+"They sent me the wrong sneakers, not what I ordered. Vry disappointed.",Wrong Product,train
+The phone case is defective and stopped working after one day. Thanks.,Damaged Item,train
+"shoes damaged mila, bilkul kharab product hai. Want to return it.",Damaged Item,train
+"The screen of the shoes is cracked, very poor packing.",Damaged Item,train
+"Delivery was very late, I waited 11 days extra. Not happy.",Late Delivery,train
+"Delivery was very late, I waited 4 days extra. Want to return it.",Late Delivery,train
+"The water bottle came too late for the event, delivery was slow.",Late Delivery,train
+Maine red jeans order kiya tha lekin galat product aaya. Not happy.,Wrong Product,train
+"Mera kurta toota hua aaya, packing kharab thi. Not happy.",Damaged Item,train
+"The t-shirt runs small, sleeves and waist are too tight. Pleasehelp.",Sizing,train
+"प्रोडक्ट टूटा हुआ आया, बिल्कुल खराब है। Please elp.",Damaged Item,train
+"The sneakers came too late for the event, delivery was slow.",Late Delivery,train
+"गलत प्रोडक्ट डिलीवर हुआ, यह मेरा ऑर्डर नहीं है। Very disappointed.",Wrong Product,train
+"Product defective hai, dress kaam nahi kar raha. Not happy.",Damaged Item,train
+"Size cart was wrong, the shirt does not fit properly. Please refund.",Sizing,train
+"Stitching came apart on the bag, it looks defective. Very disapointed.",Damaged Item,train
+"2 din der se aaya parcel, delivery late thi.",Late Delivery,train
+"Item is faulty, the watch does not turn on at all. Very disappointed.",Damaged Item,train
+"Yeh jacket bahut bada hai, mujhe chhota size chahiye. Very disappointed.",Sizing,train
+"Please let me exchange for a larger size, the shoes is tight.",Sizing,train
+Packaging was crushed and the water bottle is broken. Not happy.,Damaged Item,train
+"Stitching came apart on the phone case, it looks defective. Want to return it.",Damaged Item,train
+"stitching came apart on the phone case, it looks defective. very disappointed.",Damaged Item,train
+"प्रोडक्ट टूटा हुआ आया, बिल्कुल खराब है।",Damaged Item,train
+"Fit is terrible, the sneakers is baggy around the chest. Very disappointed.",Sizing,train
+"Galat item mila, mera mixer grinder nahi hai yeh. Please refund.",Wrong Product,train
+"9 din der se aaya parcel, delivery late thi. Want to return it.",Late Delivery,train
+stitching came apart on the jacket it looks defective.,Damaged Item,train
+"Received a broken watch, it was damaged in transit. Very disappointed.",Damaged Item,train
+The kurta is defective and stopped working after one day. Wan to return it.,Damaged Item,train
+"Wrong iem delivered, I asked for a laptop sleeve and got a different product.",Wrong Product,train
+"My order is still not delivered, it is 7 days overdue. Very disappointed.",Late Delivery,train
+"Fit is terrible, the jacket is baggy around the chest. Very disappointed.",Sizing,train
+Maine green t-shirt order kiya tha lekin galat product aaya. Not happy.,Wrong Product,train
+"2 din der se aaya parcel, delivery latethi.",Late Delivery,train
+The t-shirt is too loose and large for me. Please refund.,Sizing,train
+"पार्सल अभी तक नही आया, बहुत देरी हुई। Please help.",Late Delivery,train
+"Mera order abhi tak nhi aaya, delivery bahut late hui.",Late Delivery,train
+i ordered my usual size but the kurta is way too big. very disappointed.,Sizing,train
+The bag in the bx is a different model than the one on the order. Please refund.,Wrong Product,train
+I ordered red jeans but got the wrong colour and design.,Wrong Product,train
+"the screen of the water bottle is cracked, very poor packing.",Damaged Item,train
+"delivery was very late, i waited 8 days extra. not happy.",Late Delivery,train
+"నా షర్ట్ చాలా బిగుతుగా ఉంది, సైజ్ సరిపోలేదు. want to return it.",Sizing,train
+"order kuch aur tha, kuch aur bhej diya. thanks.",Wrong Product,train
+"Delivery was very late, I waited 5 days extra.",Late Delivery,train
+"Yeh kurta bahut bada hai, mujhe chhota size chahiye. Very disappointed.",Sizing,train
+"Mera t-shirt bahut tight hai, size fit nahi hua. Thanks.",Sizing,train
+"wrong item delivered, i asked for a watch and got a different product.",Wrong Product,train
+completely different product arrived instead of the shoes. thanks.,Wrong Product,train
+"Product defective hai, watch kaam nahi kar raha. Please refund.",Damaged Item,train
+The t-shirt is to loose and large for me. Please refund.,Sizing,train
+"The t-shirt came too late for the event, delivery was slow. Please refund.",Late Delivery,train
+"నాకు వచ్చినవస్తువు విరిగిపోయి ఉంది, పాడైపోయింది.",Damaged Item,train
+The phone case arrived cracked and the box was damaged. Want to return it.,Damaged Item,train
+నేను నల్ల షూస్ ఆర్డర్ చేశాను కానీ తెల్ల సాండల్స్ వచ్చాయి. Please refund.,Wrong Product,train
+The dress in the box is a different model than the one on the order.,Wrong Product,train
+Completely different product arrived instead of the phone case. Thanks.,Wrong Product,train
+"Mera t-shirt bahut tight hai, size ft nahi hua. Very disappointed.",Sizing,train
+"Received a broken laptop sleeve, it was damaged in transit. Thanks.",Damaged Item,train
+"The dress came with a dent and loose parts, clearly damaged.",Damaged Item,train
+"Size chart was wrong, the jeans does not fit properly. Very disappointed.",Sizing,train
+Stitching came apart on the mixer grinder it looks defective. Please help.,Damaged Item,train
+"Size chart was wrong, the jacket does not fit properly. Very disappointed.",Sizing,train
+"Fit is terrible, the kurta is baggy around the chest. Please refund.",Sizing,train
+डिब्बा टूटा हुआ था और समान खराब निकला। Please refund.,Damaged Item,train
+"please let me exchange for a larger size, the kurta is tight. please help.",Sizing,train
+"The phone case came with a dent and loose parts, clearly damaged. Thanks.",Damaged Item,train
+"Tracking has not moved for 3 days, the delivery is delayed.",Late Delivery,train
+"Stitching came apart on the shoes, it looks defective.",Damaged Item,train
+"Delivered way past the expected date, no longer needed the water bottle.",Late Delivery,train
+"Mera t-shirt bahut tight hai, size fit nahi hua.",Sizing,train
+"the jeans came with a dent and loose parts, clearly damaged. not happy.",Damaged Item,train
+"The watch came with a dent and loose parts, clearly damaged. Very disappointed.",Damaged Item,train
+The jeans arrived cracked and the box was damaged.,Damaged Item,train
+"The t-shirt came too late for the event, delivery was slow. Want to return it.",Late Delivery,train
+"Seller shipped an incorret item, this is not the phone case I bought. Thanks.",Wrong Product,train
+"Order kuch aur tha, kuch aur bhej diya. Very disappointed.",Wrong Product,train
+"size chart was wrong, the kurta does not fit properly. want to return it.",Sizing,train
+The water bottle in the box is a different model than the one on the order.,Wrong Product,train
+The headphones in the box is a different model than the one on the order. Please refund.,Wrong Product,train
+"నాకు వచ్చిన వస్తువు విరిగిపోయి ఉంది, పాడైపోయింది.",Damaged Item,train
+It was supposed to arrive last week but came 3 days late. Thanks.,Late Delivery,train
+"Too short in length, the jeans does not fit my height. Please help.",Sizing,train
+"Size galat hai, jeans fitting mein nahi aaya. Thanks.",Sizing,train
+The shirt arrived cracked and the box was damaged. Please help.,Damaged Item,train
+"mera laptop sleeve toota hua aaya, packing kharab thi. very disappointed.",Damaged Item,train
+"galat item mila, mera headphones nai hai yeh.",Wrong Product,train
+"mera shirt toota hua aaya, packing kharab thi.",Damaged Item,train
+"laptop sleeve damaged mila, bilkul kharab product hai. thanks.",Damaged Item,train
+"4 din der se aaya parcel, delivery late thi. please help.",Late Delivery,train
+"Stitching came apart on the phone case, it looks defective.",Damaged Item,train
+It was supposed to arrive last week but came 3 days late. Want to return it.,Late Delivery,train
+i ordered my usual size but the sneakers is way too big.,Sizing,train
+"मेरी शर्ट बहुत तंग है, साइज़ ठीक नहीं है। Thanks.",Sizing,train
+"Galat item mila, mera watch nahi hai yeh. Thanks.",Wrong Product,train
+"Galat item mila, mera bag ahi hai yeh.",Wrong Product,train
+"4 din der se aaya parcel, delivery late thi. Not happy.",Late Delivery,train
+"t-shirt damaged mila, bilkul kharab product hai.",Damaged Item,train
+"received a broken dress, it was damaged in transit.",Damaged Item,train
+"2 din der se aaya parcel, delivery late thi. want to return it.",Late Delivery,train
+I ordered my usual size but the shoes is way too big.,Sizing,train
+The mixer grinder in the box is a different model than the one on the order. Please help.,Wrong Product,train
+The jacket was leaking and the seal was broken on arrival. Please refund.,Damaged Item,train
+"delivery mein bahut der ho gayi, samay par nahi mila. thanks.",Late Delivery,train
+It was supposed to arrive last week but came 11 days late. Thanks.,Late Delivery,train
+"Product defective hai, shirt kaam nahi kar raha. Thanks.",Damaged Item,train
+the dress is too loose and large for me. not happy.,Sizing,train
+"Please let me exchange for a larger size, the sneakers is tight. Very disappointed.",Sizing,train
+"jacket ka size chhota nikla, return karna hai. Please help.",Sizing,train
+"6 din der se aaya parcel, delivery late thi. Please help.",Late Delivery,train
+"Shipping took far too long, the kurta reached after the festival.",Late Delivery,train
+"4 din der se aaya parcel, delivery late thi. Please refund.",Late Delivery,train
+"Delivered way past the expected date, no longer needed the jacket.",Late Delivery,train
+"Item is faulty, the bag does not turn on at all. Very disappointed.",Damaged Item,train
+"Tracking has not moved for 3 days, the delivery is delayed. Thanks.",Late Delivery,train
+I ordered grey t-shirt but got the wrong colour and design. Please refund.,Wrong Product,train
+"The shoes is much too small, I need a bigger size. Thanks.",Sizing,train
+"Naa jeans size chala pedda undi, fit avvaledu. Want to return it.",Sizing,train
+"Seller shipped an incorrect item, this is not the dress I bougt. Please refund.",Wrong Product,train
+"They sent me the wron shirt, not what I ordered.",Wrong Product,train
+The kurta is a size smaller than the label says. Thanks.,Sizing,train
+"Delivery was very late, I waited 5 days extra. Please help.",Late Delivery,train
+"The package had the wrong size variant and wrong item, not my laptop sleeve.",Wrong Product,train
+"Tracking has not moved for 5 days, the delivery is delayed. Want to return it.",Late Delivery,train
+"Received a broken phone case, it was damaged in transit.",Damaged Item,train
+The package arrived 12 days after the promised date. Want to return it.,Late Delivery,train
+"jacket damaged mila, bilkul kharab product hai. Very disappointed.",Damaged Item,train
+"पार्सल अभी तक नहीं आया, बहुत देरी हुई। Very disappointed.",Late Delivery,train
+నేను నల్ల షూస్ ఆర్డర్ చేశాు కానీ తెల్ల సాండల్స్ వచ్చాయి. want to return it.,Wrong Product,train
+"Tracking has not moved for 12 days, the delivery is delayed. Thanks.",Late Delivery,train
+"पार्सल अभी तक नहीं आया, बहुत देर हुई।",Late Delivery,train
+"Item is faulty, the shirt does not turn o at all.",Damaged Item,train
+"The phone case came too late for the event, delivery was slow. Want to return it.",Late Delivery,train
+"fit is terrible, the jeans is baggy around the chest. thanks.",Sizing,train
+"The screen of the shoes is cracked, very poor packing. Thanks.",Damaged Item,train
+Courier delayed the parcel by 7 days with no update.,Late Delivery,train
+"यह जूते बहुत बड़े हैं, फिट नहीं हो रहे। Thanks.",Sizing,train
+"Mera shirt bahut tight hai, size fit nahi hua. Not happy.",Sizing,train
+promised two day deliery but it took 6 days.,Late Delivery,train
+"Size chart was wrong, the t-shirt does not fit properly. Please help.",Sizing,train
+"My order is still not delivered, it is 5 days overdue.",Late Delivery,train
+"Wrong item delivered, I asked for a jacket ad got a different product. Thanks.",Wrong Product,train
+"size galat hai, shoes fitting mein nahi aaya.",Sizing,train
+I ordered my usual size but the dress is way too big.,Sizing,train
+"Received a broken water bottle, it was damaged in transit. Not happy.",Damaged Item,train
+I ordered a blue jeans but received a red one. Very disappointed.,Wrong Product,train
+completely different product arrived instead of te jacket. thanks.,Wrong Product,train
+the sneakers is too loose and large for me. please help.,Sizing,train
+"Tracking has not moved for 2 days, the delivery is delayed. Very disappointed.",Late Delivery,train
+"Delivered way past the expected date, no longer needed the sneakers.",Late Delivery,train
+"mera shirt toota hua aaya, packing kharab thi. want to return it.",Damaged Item,train
+"Shipping took far too long, the jeas reached after the festival.",Late Delivery,train
+"Item is faulty, the jacket does not turn on at all. Please help.",Damaged Item,train
+"Traking has not moved for 6 days, the delivery is delayed. Thanks.",Late Delivery,train
+"गलत प्रोडक्ट डिलीवर हुआ, यह मेरा ऑर्डर नहीं है। very disappointed.",Wrong Product,train
+"Wrong item delivered, I asked for a shirt and got a different product. Not happy.",Wrong Product,train
+I ordered red jacket but got the wrong colour and design. Please help.,Wrong Product,train
+"8 din der se aaya parcel, delivery late thi. Please refund.",Late Delivery,train
+Promised two day delivery but it took 10 days. Want to return it.,Late Delivery,train
+"received someone else's order, this is not my jeans. thanks.",Wrong Product,train
+"Mera order abhi tak nahi aaya, delivery bahut late hui. Please refund.",Late Delivery,train
+Packaging was crushed and the dress is broken. Please help.,Damaged Item,train
+"delivered way past the expected date, no longer needed the dress. not happy.",Late Delivery,train
+the kurta is a size smaller than the label says. please help.,Sizing,train
+"Stitching came apart on the shirt, it looks defective. Not happy.",Damaged Item,train
+Maine grey kurta order kiya tha lekin galat product aaya. Not happy.,Wrong Product,train
+"Mera phone case toota hua aaya, packing kharab thi. Very disappoited.",Damaged Item,train
+Promised two day delivery but it took 7 days.,Late Delivery,train
+The shirt arrived cracked and the box was damaged. Thanks.,Damaged Item,train
+the jeans is defective and stopped working after one day.,Damaged Item,train
+"The shoes is much too small, I need a bigger size. Please refund.",Sizing,train
+"Delivery was very late, I waited 4 days extra. Please help.",Late Delivery,train
+"delivered way past the expected date, no longer needed the shirt. please refund.",Late Delivery,train
+"Stitching came apart on the watch, it looksdefective. Please help.",Damaged Item,train
+I ordered grey kurta but got the wrong colour and design. Want to return it.,Wrong Product,train
+"Order mismatch, I got a jeans instead of a t-shirt.",Wrong Product,train
+the package arrived 5 days after the promised date. not happy.,Late Delivery,train
+"Too short in length, the shirt does not fit my height. Please help.",Sizing,train
+"The package had the wrong size variant and wrong item, not my jeans. Thanks.",Wrong Product,train
+"Galat item mila, mera water bottle nahi hai yeh. Very disappointed.",Wrong Product,train
+"watch damaged mila, bilkul kharab product hai. Not happy.",Damaged Item,train
+"11 din der se aaya parcel, delivery late thi. want to return it.",Late Delivery,train
+I ordered grey kurta but got the wrong colour and design.,Wrong Product,train
+"यह जूते बहुत बड़े हैं, फिट नहीं हो रहे। Very disappointed.",Sizing,train
+"jacket ka size chhota nikla, return karna hai. Thanks.",Sizing,train
+"mera kurta bahu tight hai, size fit nahi hua. please help.",Sizing,train
+"డెలివరీ చాలాఆలస్యంగా వచ్చింది, చెప్పిన తేదీకి రాలేదు.",Late Delivery,train
+"The t-shirt is much too small, I need a bigger size. Thanks.",Sizing,train
+"10 din der se aaya parcel, delivery late thi Thanks.",Late Delivery,train
+मैंने काली शर्ट मंगाई थी लेकिन सफेद आई गलत सामान मिला। Want to return it.,Wrong Product,train
+"Deliverywas very late, I waited 8 days extra.",Late Delivery,train
+"Naa dress size chala pedda undi, fit avvaledu.",Sizing,train
+"Galat item mila, mera watch nahi hai yeh. Please refund.",Wrong Product,train
+"Tracking has not moved for5 days, the delivery is delayed.",Late Delivery,train
+Maine black t-shirt order kiya tha lekin galat product aaya. Thanks.,Wrong Product,train
+"Size chart was wrong, the jacket does not fit properly. Thanks.",Sizing,train
+"Mera jacket bahut tight hai, size fit nahi hua. Thanks.",Sizing,train
+"Order mismatch, I got a headphones instead of a jeans. Please refund.",Wrong Product,train
+"Naaku laptop sleeve damage ayyi vacchindi, broken undi. Very disappointed.",Damaged Item,train
+"naa order ink raledu, chala late ayyindi. not happy.",Late Delivery,train
+"Item is faulty, the jeans does not turn on at all.",Damaged Item,train
+"7 din der se aaya arcel, delivery late thi.",Late Delivery,train
+"The bag came too late for the event, delivery was slow.",Late Delivery,train
+There is a tear and a big scratch on the jeans.,Damaged Item,train
+"Please let me exchange for a larger size, the shirt is tight.",Sizing,train
+It was supposed to arrive last week but came 2 days late. Not happy.,Late Delivery,train
+"Naa jeans size chala pedda undi, fit avvaledu.",Sizing,train
+"shipping took far too long, the phone case reached after the festival. please help.",Late Delivery,train
+"Naaku wrong item vacchindi, nenu order chesindi kaadu. Please help.",Wrong Product,train
+Maine blue dress order kiya tha lekin galat product aaya. Not happy.,Wrong Product,train
+"the kurta runs small, sleeves and waist are too tight. want to return it.",Sizing,train
+"Too short in length, the shirt does not fit my height.",Sizing,train
+"నాకు వచ్చిన వస్తువు విరిగిపోయి ఉంది, పాడైపోయింది. Very disappointed.",Damaged Item,train
+It was supposed to arrive last week but came 4 days late.,Late Delivery,train
+The package arrived 3 days after the promised date.,Late Delivery,train
+"Item is faulty, the mixer grinder does not turn on at all. Very disappointed.",Damaged Item,train
+It was supposed to arrive last week but came 6 days late.,Late Delivery,train
+"item is faulty, the jeans does not turn on at all.",Damaged Item,train
+I ordered my usual size but the shirt is way too big.,Sizing,train
+"8 din der se aaya parcel, delivery late thi. Thanks.",Late Delivery,train
+Completely different product arrived instead of the jeans.,Wrong Product,train
+The t-shirt is too tight and does not fit me. Thanks.,Sizing,train
+"Delivery mein bahut der ho gayi, samay pr nahi mila.",Late Delivery,train
+"Tracking has not moved for 12 days, the delivery is delayed. Not happy.",Late Delivery,train
+The shoes is a sze smaller than the label says.,Sizing,train
+"నాకు వచ్చిన వస్తువు విరిగిపోయి ఉంది, పాడైపోయింది. Not happy.",Damaged Item,train
+"Tracking has not moved for 9 days, the delivery is delayed.",Late Delivery,train
+"प्रोडक्ट टूटा हुआ आया, बिल्कुल खराब है। very disappointed.",Damaged Item,train
+"galat item mila, mera dress nahi hai yeh. please help.",Wrong Product,train
+"Size galat hai, shirt fitting mein nahi aaya. Please refund.",Sizing,train
+"Galat item mila, mera jeans nahi hai yeh.",Wrong Product,train
+I ordered my usual size but the kurta is way too big. Not happy.,Sizing,train
+I ordered a black ress but received a white one. Very disappointed.,Wrong Product,train
+"They sent me the wrong t-shirt, not what I ordered.",Wrong Product,train
+"kurta damaged mila, bilku kharab product hai. Want to return it.",Damaged Item,train
+The t-shirt is too loose and large for me.,Sizing,train
+Packaging was crushed and the mixer grinder is broken.,Damaged Item,train
+"trackng has not moved for 10 days, the delivery is delayed. please refund.",Late Delivery,train
+the headphones is defective and stopped working after one day.,Damaged Item,train
+"please let me exchange for a larger size, the jacket is tight. not happy.",Sizing,train
+"पार्सल अभी तक नहीं आया, बहुत देरी हुई। thanks.",Late Delivery,train
+"Stitching came apart on the t-shirt, it looks defective.",Damaged Item,train
+"The t-shirt runs small, sleeves and waist are too tight. Please refund.",Sizing,train
+"Too short in length, the shirt does not fit my height. Please refund.",Sizing,train
+"Shipping took far too long, the sneakers reached after the festival. Want to return it.",Late Delivery,train
+"jacket ka size chhota nikla, return karna hai. Very disappointed.",Sizing,train
+The jacket is too tight and does not fit me. Very disappointed.,Sizing,train
+maine green t-shirt order kiya tha lekin galat product aaya. please refund.,Wrong Product,train
+"నా షర్ట్ చాలా బిగుతుగా ఉంది, సైజ్ సరిపోలేదు. Not happy.",Sizing,train
+"Seller shipped an incorrect item, this is not the shoes I bought.",Wrong Product,train
+"Naaku phone case damage ayyi vacchindi, broken undi.",Damaged Item,train
+"Yeh shoes bahut bada hai, mujhe chhota size chahiye. Not happy.",Sizing,train
+"The pckage had the wrong size variant and wrong item, not my mixer grinder. Thanks.",Wrong Product,train
+"Shipping took far too lng, the phone case reached after the festival.",Late Delivery,train
+"Shipping took far too long, the dress reached after the festival. Want to return it.",Late Delivery,train
+"Shipping took far too long, the bag reached after the festival.",Late Delivery,train
+"पार्सल अभी तक नहीं आया, बहुत देरी हुई। Please refund.",Late Delivery,train
+"Order mismatch, I got a headphones instead of a dress. Not happy.",Wrong Product,train
+Courier delayed the parcel by 2 days with no update. Very disappointed.,Late Delivery,train
+"Wrong item delivered, I asked for a phone case and got a differnt product. Want to return it.",Wrong Product,train
+"size chart was wrong, the jacket does not fit properly.",Sizing,train
+"12 din der se aaya pacel, delivery late thi.",Late Delivery,train
+"The jacket came with a dent and loose parts, clearly damaged.",Damaged Item,train
+Promised two day delivery but it took 12 days.,Late Delivery,train
+The t-shirt is too loose and large for me. Want to return it.,Sizing,train
+"Stitching came apart on the watch, it looks defective. Thanks.",Damaged Item,train
+"Size chart was wrong, the jeans does not fit properly. Please refund.",Sizing,train
+"Yeh shoes bahut bada hai, mujhe chhota size chahiye. Please help.",Sizing,train
+Packaging was crushed and the kurta is broken. Not happy.,Damaged Item,train
+Promised two day delivery but it took 9 days.,Late Delivery,train
+"Received a broken shoes, it was damaged in transit.",Damaged Item,train
+"the shirt came too late for the event, delivery was slow.",Late Delivery,train
+"delivery was very late, i waited 4 days extra. please refund.",Late Delivery,train
+"delivery mein bahut der ho gayi, samay par nahi mila. very disappointed.",Late Delivery,train
+Maine black shirt order kiya tha lekin galat product aaya. Want to return it.,Wrong Product,train
+"the package had the wrong size variant and wrong item, not my headphones. want to return it.",Wrong Product,train
+Promised two day delivery but it took 9 days. Not happy.,Late Delivery,train
+i ordered a red jeans but received a blue one. thanks.,Wrong Product,train
+courier delayed the parcel by 2 days with no update. want to return it.,Late Delivery,train
+The sneakers is too tight and does not fit me. Very disappointed.,Sizing,train
+courer delayed the parcel by 4 days with no update. please help.,Late Delivery,train
+"Received someone else's order, this is not my kurta. Thanks.",Wrong Product,train
+"The laptop sleeve came too late for the event, delivery was slow. Thanks.",Late Delivery,train
+"order kuch aur tha, kuchaur bhej diya.",Wrong Product,train
+Courier delayed the parcel by 12 days with no update. Please refund.,Late Delivery,train
+"Delivered way past the expected date, no longer needed the jacket. Not happy.",Late Delivery,train
+"ऑर्डर बहुत देर से पहुंचा, डिलीवरी लेट हो गई।",Late Delivery,train
+The shoes in the box is a different model than the one on the order. Please refund.,Wrong Product,train
+"Product dfective hai, kurta kaam nahi kar raha.",Damaged Item,train
+Courier delayed the parcel by 4 days with no update. Please refund.,Late Delivery,train
+"They sent me the wrong bag, not what I ordered. Please help.",Wrong Product,train
+The package arrived 8 days after the promised date.,Late Delivery,train
+"Delivered way past the expected date, no longer needed the phone case. Very disappointed.",Late Delivery,train
+"मेरी शर्ट बहुत तंग है, साइज़ ठीक नहीं है। Not happy.",Sizing,train
+डिब्बा टूटा हुआ था और सामान खराब निकला। Very disappointed.,Damaged Item,train
+Completely different product arrived instead of the kurta.,Wrong Product,train
+"Order mismatch, I got a shirt instead of a kurta. Not happy.",Wrong Product,train
+The shoes was leaking and the seal was broken on arrival.,Damaged Item,train
+నేను నల్ల షూస్ ఆర్డర్ చేశాను కానీ తెల్ల సాండల్స్ వచ్చాయి. Please help.,Wrong Product,train
+"They sent me the wrong t-shirt, not what I ordered. Thanks.",Wrong Product,train
+"Item is faulty, the watch does not turn on at all. Please refund.",Damaged Item,train
+डिब्बा टूटा हुआ था और साान खराब निकला। Thanks.,Damaged Item,train
+packaging was crushed and the jacket is broken.,Damaged Item,train
+The bag in the box is a different model than the one on the order. Not happy.,Wrong Product,train
+Maine black shoes order kiya tha lekin galat product aaya. Very disappointed.,Wrong Product,train
+"The package had the wrong size variant and wrong item, not my water bottle. Not happy.",Wrong Product,train
+"मैंने काली शर्ट मंगाई थी लेकिन सफेद आई, गलत समान मिला।",Wrong Product,train
+"Shipping took far too long, the laptop sleeve reached after the festival. Please help.",Late Delivery,train
+"मैंने काली शर्ट मंगाई ी लेकिन सफेद आई, गलत सामान मिला।",Wrong Product,train
+The jacket in the box is a different model than the one on the order. Thanks.,Wrong Product,train
+Maine green shirt order kiya tha lekin galat product aaya. Very disappointed.,Wrong Product,train
+"The mixer grinder came too late for the event, delivery was slow.",Late Delivery,train
+"Delivery mein bahut der ho gayi, samay par nahi mila. Plase refund.",Late Delivery,train
+నేను నల్ల షూస్ ఆర్డర్ చేశాను కానీ తెల్ల సాండల్స్ వచ్చాయి.,Wrong Product,train
+"8 din der se aaya parcel, delivery late thi.",Late Delivery,train
+"Tracking has not moved for 11 days, the delivery is delayed.",Late Delivery,train
+Courier delayed the parcel by 9 days wit no update.,Late Delivery,train
+"ऑर्डर बहुत दर से पहुंचा, डिलीवरी लेट हो गई।",Late Delivery,train
+Packaging was crushed and the phone case is broken. Not happy.,Damaged Item,train
+The watch arrived cracked and the box was damaged. Please refund.,Damaged Item,train
+"Galat item mila, mera shoes nahi hai yeh. Not happy.",Wrong Product,train
+"డెలివరీ చాలా ఆలస్యంగా వచ్చింది, చెప్పిన తేదీకి రాలేదు. Want to return it.",Late Delivery,train
+"Naaku jacket damage ayyi vacchindi, broken undi. Want to return it.",Damaged Item,train
+"mixer grinder damaged mila, bilkul kharab product hai. Please help.",Damaged Item,train
+"Product defective hai, laptop sleeve kaam nahi kar raha. Please help.",Damaged Item,train
+"Wrong item delivered, I asked for a kurta and got a different product. Thanks.",Wrong Product,train
+"Order mismatch, I got a mixer grinder instead of a dress. Please refund.",Wrong Product,train
+"Shipping took far too long, the shirt reached after the festival.",Late Delivery,train
+"order mismatch, i got a headphones instead of a sneakers. not happy.",Wrong Product,train
+There is a tear and a big scratch on the sneakers. Not happy.,Damaged Item,train
+"Received someone else's order, this is not my watch. Please help.",Wrong Product,train
+There is a tear and a big scratch on the phone case.,Damaged Item,train
+"Order mismatch, I got a water bottle instead of a dress.",Wrong Product,train
+"My order is still not delivered, it is 6 days overdue.",Late Delivery,train
+"Product defective hai, shirt kaam nahi kar raha. Please refund.",Damaged Item,train
+Courier delayed the parcel by 10 days with no update.,Late Delivery,train
+Completely different product arrived instead of the shoes. Thanks.,Wrong Product,train
+I ordered my usual size but the jeans is way too big. Please refund.,Sizing,train
+It was supposed to arrive last week but came 11 days late.,Late Delivery,train
+"मेरी शर्ट बहुत तंग है, साइज़ ठीक नहीं है। please help.",Sizing,train
+"They sent me the wrong water bottle, not what I ordered. Not happy.",Wrong Product,train
+There is a tear and a big scratch on the laptop sleeve. Want to return it.,Damaged Item,train
+"They sent me the wrong shoes, not what I ordered.",Wrong Product,train
+"mera jeans toota hua aaya, packing kharab thi. please refund.",Damaged Item,train
+"The screen of the headphones is cracked, very poor packing. Not happy.",Damaged Item,train
+courier delayed the parcel by 12 days wth no update. want to return it.,Late Delivery,train
+"డెలివరీ చాలా ఆలస్యంగా వచ్చింది, చెప్పిన తేదీకి రాలేదు. Thanks.",Late Delivery,train
+"They sent me the wrong shirt, not what I ordered. Please help.",Wrong Product,train
+There is a tear and a big scratch on the t-shirt. Very disappointed.,Damaged Item,train
+Courier delayed the parcel by 8 days with no update.,Late Delivery,train
+Maine green kurta order kiya tha lekin galat product aaya. Want to return it.,Wrong Product,train
+"मेरी शर्ट बहुत तंग है, साइज़ ठीक नहीं है। please refund.",Sizing,train
+"Size chart was wrong, the t-shirt does not fit properly. Thanks.",Sizing,train
+डिब्बा टूटा हुआ था और सामान खराब निकला। very disappointed.,Damaged Item,train
+"water bottle damaged mila, bilkul kharab product hai. Please refund.",Damaged Item,train
+The shoes is a size smaller than the label says. Not happy.,Sizing,train
+The bag arrived cracked and the box was damaged. Thanks.,Damaged Item,train
+"Tracking has not moved for 5 days, the delivery s delayed. Thanks.",Late Delivery,train
+"The package had the wrong size variant and wrong item, not my sneakers. Very disappointed.",Wrong Product,train
+"Wrong item delivered, I asked for a t-shirt and got a different product. Please help.",Wrong Product,train
+"ऑर्डर बहुत देर से पहुंचा, डिलीवरी लेट हो गई। thanks.",Late Delivery,train
+"jeans damaged mila, bilkul kharab product hai. Want to return it.",Damaged Item,train
+"9 din der se aaya parcel, delivery late thi. Please help.",Late Delivery,train
+"product defective hai, jeans kaam nahi kar raha. thanks.",Damaged Item,train
+"Tracking has not moved for 10 days, the delivery is delayed. Please help.",Late Delivery,train
+"Product defective hai, jeans kaam nahi kar raha.",Damaged Item,train
+"पारसल अभी तक नहीं आया, बहुत देरी हुई। Very disappointed.",Late Delivery,train
+the bag arrived cracked and the box was damaged.,Damaged Item,train
+"sneakers damaged mila, bilkul kharab product hai. thanks.",Damaged Item,train
+"Naa sneakers size chala pedda undi, fit avvaledu.",Sizing,train
+"The screen of the laptop sleeve is cracked, very poor packing. Please hlp.",Damaged Item,train
+Promised two day delivery but it ook 3 days.,Late Delivery,train
+"10 din der se aaya parcel, delivery late thi.",Late Delivery,train
+"Yeh jeans bahut bada hai, mujhe chhota size chahiye. Please refund.",Sizing,train
+The kurta arrived cracked and the box was damaged. Thanks.,Damaged Item,train
+"the package had the wrong size variant and wrong item, not my kurta. please refund.",Wrong Product,train
+I ordered a green shoes but received a white one. Not happy.,Wrong Product,train
+Packaging was crushed and the watch is broken. Thanks.,Damaged Item,train
+"the jacket came with a dent and loose parts, clearly damaged.",Damaged Item,train
+"Too short in length, the shoes does not fit my height. Please help.",Sizing,train
+"Too short in length, the sneakers does not fit my height. Very disappointed.",Sizing,train
+Completely different product arrived instead of the t-shirt.,Wrong Product,train
+"shoes ka size chhota nikla, return karna hai. Please help.",Sizing,train
+"seller shipped an incorrect item, this is not the headphones i bought.",Wrong Product,train
+The shoes is too tight and does not fit me. Want to return it.,Sizing,train
+"6 din der se aaya parcel, delivery late thi.",Late Delivery,train
+"Delivery was very late, I wited 10 days extra. Please refund.",Late Delivery,train
+The dress is too loose and large for me. Want to return it.,Sizing,train
+The sneakers is too loose and large for me.,Sizing,train
+"Too short in length, the jeans dos not fit my height.",Sizing,train
+it was supposed to arrive last week but came 9 days late. not happy.,Late Delivery,train
+"मेरी शर्ट बहुत तंग है, साइज़ ठीक नहीं है। Please help.",Sizing,train
+"Naaku laptop sleeve damage ayyi vacchindi, broken undi.",Damaged Item,train
+"delivery was very late, i waited 10 days extra. very disappointed.",Late Delivery,train
+Completely different product arrived instead of the shirt.,Wrong Product,train
+I ordered green dress but got the wrong colour and design.,Wrong Product,train
+I ordered a black dress but received a white one. Want to return it.,Wrong Product,train
+"Item is faulty, the sneakers does not turn on at all. Please refund.",Damaged Item,train
+"Order mismatch, I gota sneakers instead of a kurta. Please refund.",Wrong Product,train
+"Order kuch aur tha, kuch aur bhej diya. Want to return it.",Wrong Product,train
+"Naaku watch damage ayyi vacchindi, broken undi.",Damaged Item,train
+the package arrived 5 days after the romised date.,Late Delivery,train
+"Fit is terrible, the shoes is baggy around the chest. Please refund.",Sizing,train
+It was supposed to arrive last week but came 6 days late. Very disappointed.,Late Delivery,train
+The dress is too tight and does not fit me. Thanks.,Sizing,train
+"wrong item delivered, i asked for a sneakers and got a diffeent product. please refund.",Wrong Product,train
+"मैंने काली शर्ट मंगाई थी लेकि सफेद आई, गलत सामान मिला। Not happy.",Wrong Product,train
+"నా షర్ట్ చాలా బిగుతుగా ఉంది, సైజ్ సరిపోలేదు. please help.",Sizing,train
+"Size galat hai, jeans fitting mein nahi aaya. Please help.",Sizing,train
+"too short in length, the t-shirt does not fit my height. please refund.",Sizing,train
+The shoes is defective and stopped working after one day. Very disappointed.,Damaged Item,train
+"यह जूते बहुत बड़े हैं, फिट नहीं हो रहे।",Sizing,train
+"shoes damaged mila, bilkul kharab product hai. Not happy.",Damaged Item,train
+"The package had the wrong size variant and wrong item, not my kurta. Want to return it.",Wrong Product,train
+The jacket is defective and stopped working after one day. Thanks.,Damaged Item,train
+"Fit is terrible, the kurta is baggy around the chest. Thanks.",Sizing,train
+"Delivery was very late, I waited 4 days extra.",Late Delivery,train
+the jeans arrived cracked and the box was damaged thanks.,Damaged Item,train
+"my order is still not delivered, it is 12 ays overdue.",Late Delivery,train
+"please let me exchange for a larger size, the shirt is tight. want to return it.",Sizing,train
+promised two day delivery but it took 3 days.,Late Delivery,train
+The headphones in the box is a different model than the one on the order.,Wrong Product,train
+"Wrong item delivered, I asked for a headphones and got a different product.",Wrong Product,train
+Promised two day delivery but it took 3 days. Please refund.,Late Delivery,train
+I ordered a red kurta but received a grey one. Not happy.,Wrong Product,train
+"Fit is terrible, the t-shirt is baggy around the chest.",Sizing,train
+"The phone case came too late for the event, delivery was slow.",Late Delivery,train
+"The screen of the headphones is cracked, very poor packing. Very disappointed.",Damaged Item,train
+"Mera order abhi tak nahi aaya, delivery bahut late hui. Very disappointed.",Late Delivery,train
+"Mera jeans bahut tight hai, size fit nahi hua. Thanks.",Sizing,train
+"Received a broken kurta, it was damaged in transit.",Damaged Item,train
+"The dress is much too small, I need a bigger size.",Sizing,train
+"yeh jacket bahut bada hai, mujhe chhota size chahiye. not happy.",Sizing,train
+The package arrived 7 days after the promised date. Very disappointed.,Late Delivery,train
+डिबबा टूटा हुआ था और सामान खराब निकला। Please help.,Damaged Item,train
+"jeans ka size chhota nikla, return karna hai.",Sizing,train
+"Received a broken bag, it was damaged in transit.",Damaged Item,train
+"Shipping took far too lng, the shoes reached after the festival. Please help.",Late Delivery,train
+"డెలివరీ చాలా ఆలస్యంగా వచ్చింది, చెప్పిన తేదీకి రాలేదు.",Late Delivery,train
+It was supposed to arrive last week but came 8 days late. Please help.,Late Delivery,train
+"गलत प्रोडक्ट डिलीवर हुआ, यह मेरा ऑर्डर नहीं है। Thanks.",Wrong Product,train
+"Product defective hai, t-shirt kaam nahi kar raha. Please help.",Damaged Item,train
+Completely different product arrived instead of the mixer grinder. Please refund.,Wrong Product,train
+"Order mismatch, I got a sneakers instead of a t-shirt. Very disappointed.",Wrong Product,train
+"Seller shipped an incorrect item, this is not the dress I bought. Very disappointed.",Wrong Product,train
+"They sent me the wrong kurta, not what I ordered. Thanks.",Wrong Product,train
+"Delivery mein bhut der ho gayi, samay par nahi mila. Please help.",Late Delivery,train
+the package arrived 4 days after the promised date. very disappointed.,Late Delivery,train
+I ordered a green kurta but received a black one.,Wrong Product,train
+"Size galat hai, sneakers fitting mein nahi aaya. Want to return it.",Sizing,train
+"kurta kasize chhota nikla, return karna hai. not happy.",Sizing,train
+the jeans arrived cracked and the box was damaged. thanks.,Damaged Item,train
+the headphones is defective and stopped working after one day. thanks.,Damaged Item,train
+"order kuch aur tha, kuch aur bhej diya. please refund.",Wrong Product,train
+I ordered a gre shoes but received a black one.,Wrong Product,train
+"డెలివరీ చాలా ఆలస్యంగా వచ్చింది, చెప్పినతేదీకి రాలేదు. Please help.",Late Delivery,train
+"मैंने काली शर्ट मंगाई थी लेकिन सफेद आई, गलत सामान मिला। Thanks.",Wrong Product,train
+The jeans is too loose and large for me. Very disappointed.,Sizing,train
+"Galat item mila, mera mixer grinder nahi hai yeh. Very disapponted.",Wrong Product,train
+डिब्बा टूटा हुआ था और सामान खराब निकला। Thanks.,Damaged Item,train
+the phone case was leaking and the seal was broken on arrival.,Damaged Item,train
+"Naaku wrong item vacchindi, nenu orer chesindi kaadu. Very disappointed.",Wrong Product,train
+the watch was leaking and the seal was broken on arrival.,Damaged Item,train
+"Mera shirt bahut tight hai, size fit nahi hua. Want to return it.",Sizing,train
+the kurta is too loose and large for me. very disappointed.,Sizing,train
+The shoes is too loose and large for me. Not happy.,Sizing,train
+"Item is faulty, the phone case does not turn on at all.",Damaged Item,train
+"Size galat hai, jacket fitting mein nahi aaya. Very disappointed.",Sizing,train
+Completely different product arrived instead of the phone case. Want to return it.,Wrong Product,train
+"నా షర్ట చాలా బిగుతుగా ఉంది, సైజ్ సరిపోలేదు. Thanks.",Sizing,train
+"the laptop sleeve came with a dent and loose parts, clearly damaged. not happy.",Damaged Item,train
+"यह जूते बहुत बड़े हैं, फिट नहीं हो रे। Want to return it.",Sizing,train
+"The dress came with a dent and loose parts, clearly damaged. Thanks.",Damaged Item,train
+"4 din der se aaya parcel, delivery late thi. Please help.",Late Delivery,train
+"My order is still not delivered, it is 12 days overdue.",Late Delivery,train
+"Wrong item delivered, I asked for a laptop sleeve and got a different product. Not happy.",Wrong Product,train
+"my order is still not delivered, it is 2 days overdue. thanks.",Late Delivery,train
+"Mera mixer grinder toota hua aaya, packing kharab thi. Please refund.",Damaged Item,train
+The laptop sleeve in the box is a different model than the one on the order.,Wrong Product,train
+"Delivery was very late, I waited 12 days extra.",Late Delivery,train
+the package arrived 6 days after the promised date. want to return it.,Late Delivery,train
+"The shoes came with a dent and loose parts, clearly damaged. Thanks.",Damaged Item,train
+"Shipping took far too long, the dress reached after the festival.",Late Delivery,train
+"The bag came with a dent and loose parts, clearly damaged.",Damaged Item,train
+"Received a broken mixer grinder, it was damaged in transit.",Damaged Item,train
+"Fit is terrible, the sneakers is baggy around the chest.",Sizing,train
+"Delivery was very late, I waited 4 days extra. Very disappointed.",Late Delivery,train
+"Product defective hai, headphones kaam nahi kar raha. Please refund.",Damaged Item,train
+Thereis a tear and a big scratch on the shoes.,Damaged Item,train
+I ordered a red shoes but received a white one. Please refund.,Wrong Product,train
+"Shipping took far too long, the shirt reached after the festival. Please refund.",Late Delivery,train
+"प्रोडक्ट टूटा हुआ आया, बिल्कुल खराब है। Please refund.",Damaged Item,train
+"Order mismatch, I got a laptop sleeve instead of a shoes. Want to return it.",Wrong Product,train
+I ordered my usual ize but the kurta is way too big.,Sizing,train
+"Delivered way past the expected date, no longer needed the bag. Thanks.",Late Delivery,train
+The watch arrived cracked and the box was damaged. Very disappointed.,Damaged Item,train
+The water bottle was leaking and the seal was broken on arrival. Please refund.,Damaged Item,train
+"shirt ka size chhota nikla, return karna hai.",Sizing,train
+"shoes ka size chhota nikla, return karna hai. Thanks.",Sizing,train
+i ordered blue shirt but got the wrong colour and design. want to return it.,Wrong Product,train
+"yeh sneakers bahut bada hai, mujhe chhota size chahiye.",Sizing,train
+i ordered blue jacket but got the wrong colour and design.,Wrong Product,train
+"Mera sneakers bahut tight hai, size fit nahi hua. Not happy.",Sizing,train
+"Naaku jeans damage ayyi vacchindi, broken undi.",Damaged Item,train
+Completely different product arrived instead of the kurta. Want to return it.,Wrong Product,train
+"मेरी शर्ट बहुत तंग है, साइज़ ठीक नहीं है। Want to return it.",Sizing,train
+There is a tear and a big scratch on the sneakers.,Damaged Item,train
+"Naaku wrong item vacchindi, nenu order chesindi kaadu. Thanks.",Wrong Product,train
+"Delivery was very late, I waited 11 days extra. Please refund.",Late Delivery,train
+"నా షర్ట్ చాలా బిగుతుగా ఉంది, సైజ్ సరిపోలేదు. Please help.",Sizing,train
+The t-shirt arrived cracked and the box was damaged. Please help.,Damaged Item,train
+The t-shirt in the box is a different model than the one on the order. Please refund.,Wrong Product,train
+"The watch came too late for the event, delivery was slow.",Late Delivery,train
+The shirt is too loose and large for me.,Sizing,train
+"Delivery was very late, I waited 12 days extra. Not happy.",Late Delivery,train
+"Item is faulty, the shoes does not turn on at all. Want to return it.",Damaged Item,train
+"The package had the wrong size variant and wrong item, not my phone case. Want to return it.",Wrong Product,train
+I ordered a blue jeans but received a white one. Not happy.,Wrong Product,train
+I ordered my usual size but the kurta is wa too big.,Sizing,train
+i ordered a grey t-shirt but received a black one. not happy.,Wrong Product,train
+"Please let me exchange for a larger size, the jeans is tight.",Sizing,train
+completely different product arrived instead of the jacket. very disappointed.,Wrong Product,train
+The shirt is a size smaller than the label says. Please help.,Sizing,train
+"dress ka size chhota nikla, return karna hai.",Sizing,train
+The package arrived 7 days after the promised date. Please help.,Late Delivery,train
+The laptop sleeve in the box is a different model than the one on the order. Please refund.,Wrong Product,train
+"Shipping took far too long, the shoes reached after the festival. Please help.",Late Delivery,train
+I ordered white eans but got the wrong colour and design. Please help.,Wrong Product,train
+"Order mismatch, I got a phone case instead of a shirt.",Wrong Product,train
+"Order mismatch, I got a watch insteadof a shoes.",Wrong Product,train
+"The screen of the water bottle is cracked, very poor packing.",Damaged Item,train
+"wrong item delivered, i asked for a headphones and got a different product.",Wrong Product,train
+I ordered black jeans but got the wrong colour and design. Please refund.,Wrong Product,train
